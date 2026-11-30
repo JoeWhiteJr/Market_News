@@ -1,42 +1,42 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-27T13:02:12.039596+00:00",
-  "brief_date": "2026-11-27",
+  "generated_at": "2026-11-30T13:01:24.791418+00:00",
+  "brief_date": "2026-11-30",
   "macro_read": null,
   "headlines": [
     {
-      "id": "mm-2026-11-27-1",
-      "title": "China Drives Biggest Stock Gain Since 2024 With Rare Midday Vow",
-      "source": "bloomberg.com",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-27/china-s-cabinet-stresses-market-support-in-midday-release",
-      "published_at": "2026-11-27T12:00:00Z",
-      "summary": "When Beijing drops a rare midday market-support statement, you put down your coffee and pay attention — this is the kind of tape-moving intervention that ripples from Shanghai to the S&P. China-exposed names, emerging market ETFs, and commodity plays like copper all feel this one immediately. The timing, right as U.S. futures are rallying post-Thanksgiving, amplifies the risk-on signal across every asset class.",
+      "id": "mm-2026-11-30-1",
+      "title": "Elon Musk's Tesla and SpaceX Near Historic $3 Trillion All-Stock Merger | WSJ",
+      "source": "youtube.com",
+      "url": "https://www.youtube.com/watch?v=PFwO7OSDOH8",
+      "published_at": "2026-11-30T12:00:00Z",
+      "summary": "Listen up — this is the tape-stopper of the week. A Tesla-SpaceX all-stock merger would be the largest corporate deal in history, reshuffling index weights, forcing passive funds to rebalance, and lighting up every EV, aerospace, and satellite name on the board. TSLA alone moves the S&P and Nasdaq meaningfully, and the arb community will be all over this from the open.",
       "tickers": [
-        "FXI"
+        "TSLA"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-11-27-2",
-      "title": "Attack on Saudi Aramco's Jazan refinery kills worker, halts some operations",
-      "source": "news.google.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORnNINWJlUzU0bDVSQ1Z5TWhtZTl1dzVxa01lbWhiMTg0bjBKZzQtbld6RmpIQ3NOSkctT29wTmdmR3VCcHpMbzdBQUdQSU0wVWItQU1COHhCS1BzYnpoOTJsRzl2TWp0aVNNZWVpZVFhS2cwWXVtNnA0bzRfUXNTRTJRTEVHem5BY2V2SURxZG9Vb3VkT3FNa1RuR3RfZWJQUE15WTdGaVFudnJaeVJIdVhXdE9PcWFuY2c",
-      "published_at": "2026-11-27T12:00:00Z",
-      "summary": "A direct hit on Saudi Aramco infrastructure is the kind of headline that gets oil traders off their bar stools on a holiday weekend — supply disruption risk at the world's biggest crude exporter is never background noise. Pair this with the OPEC+ quota meeting Sunday and Iranian drone activity in Kuwait, and you've got a genuine geopolitical bid under crude. Energy sector and defense names will feel this on the open.",
+      "id": "mm-2026-11-30-2",
+      "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
+      "published_at": "2026-11-30T12:00:00Z",
+      "summary": "Three tankers down in the Strait of Hormuz — that's roughly 20% of global seaborne oil passing through a shooting gallery. Energy names, defense contractors, and shipping stocks all get a bid on this; airlines and refiners get hit from the other side. This is the kind of headline that moves crude fast and keeps the risk-off crowd reaching for the phone.",
       "tickers": [
         "USO"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-11-27-3",
-      "title": "Stocks are poised for a Friday jump — right into a $100 billion wave of automated selling, Goldman Sachs warns",
-      "source": "marketwatch.com",
-      "url": "https://www.marketwatch.com/story/stocks-are-poised-for-a-friday-jump-right-into-a-100-billion-wave-of-automated-selling-goldman-sachs-warns-aba6440f?mod=mw_rss_topstories",
-      "published_at": "2026-11-27T12:00:00Z",
-      "summary": "Goldman's desk flagging $100 billion in systematic selling pressure into a holiday-thin tape is the kind of flow warning that makes every buy-the-dip cowboy think twice. CTA and vol-control funds don't care about your fundamental thesis — they sell when the model says sell, and a light-volume Black Friday session is exactly when that kind of forced flow can punch above its weight. Watch the intraday action closely; the open gap could get faded hard.",
+      "id": "mm-2026-11-30-3",
+      "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
+      "published_at": "2026-11-30T12:00:00Z",
+      "summary": "Huang back in the chair at Nvidia is already a story, but walking into a hostile Congress over China chip smuggling is a whole different animal — this puts export controls, AI capex, and the entire semiconductor supply chain back in the crosshairs. NVDA has been trying to claw back from a 52-week hole, and a bad day on the Hill could kneecap the AI trade's fragile comeback. Watch the SOX index for collateral damage.",
       "tickers": [
-        "SPY"
+        "NVDA"
       ],
       "sentiment": null
     }
@@ -44,26 +44,26 @@
   "top_movers": [
     {
       "rank": 1,
-      "ticker": "FXI",
-      "category": "macro",
-      "title": "China Drives Biggest Stock Gain Since 2024 With Rare Midday Vow",
-      "justification": "When Beijing drops a rare midday market-support statement, you put down your coffee and pay attention — this is the kind of tape-moving intervention that ripples from Shanghai to the S&P. China-exposed names, emerging market ETFs, and commodity plays like copper all feel this one immediately. The timing, right as U.S. futures are rallying post-Thanksgiving, amplifies the risk-on signal across every asset class.",
+      "ticker": "TSLA",
+      "category": "single_name",
+      "title": "Elon Musk's Tesla and SpaceX Near Historic $3 Trillion All-Stock Merger | WSJ",
+      "justification": "Listen up — this is the tape-stopper of the week. A Tesla-SpaceX all-stock merger would be the largest corporate deal in history, reshuffling index weights, forcing passive funds to rebalance, and lighting up every EV, aerospace, and satellite name on the board. TSLA alone moves the S&P and Nasdaq meaningfully, and the arb community will be all over this from the open.",
       "verdict": null
     },
     {
       "rank": 2,
       "ticker": "USO",
       "category": "geopolitical",
-      "title": "Attack on Saudi Aramco's Jazan refinery kills worker, halts some operations",
-      "justification": "A direct hit on Saudi Aramco infrastructure is the kind of headline that gets oil traders off their bar stools on a holiday weekend — supply disruption risk at the world's biggest crude exporter is never background noise. Pair this with the OPEC+ quota meeting Sunday and Iranian drone activity in Kuwait, and you've got a genuine geopolitical bid under crude. Energy sector and defense names will feel this on the open.",
+      "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+      "justification": "Three tankers down in the Strait of Hormuz — that's roughly 20% of global seaborne oil passing through a shooting gallery. Energy names, defense contractors, and shipping stocks all get a bid on this; airlines and refiners get hit from the other side. This is the kind of headline that moves crude fast and keeps the risk-off crowd reaching for the phone.",
       "verdict": null
     },
     {
       "rank": 3,
-      "ticker": "SPY",
-      "category": "macro",
-      "title": "Stocks are poised for a Friday jump — right into a $100 billion wave of automated selling, Goldman Sachs warns",
-      "justification": "Goldman's desk flagging $100 billion in systematic selling pressure into a holiday-thin tape is the kind of flow warning that makes every buy-the-dip cowboy think twice. CTA and vol-control funds don't care about your fundamental thesis — they sell when the model says sell, and a light-volume Black Friday session is exactly when that kind of forced flow can punch above its weight. Watch the intraday action closely; the open gap could get faded hard.",
+      "ticker": "NVDA",
+      "category": "single_name",
+      "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
+      "justification": "Huang back in the chair at Nvidia is already a story, but walking into a hostile Congress over China chip smuggling is a whole different animal — this puts export controls, AI capex, and the entire semiconductor supply chain back in the crosshairs. NVDA has been trying to claw back from a 52-week hole, and a bad day on the Hill could kneecap the AI trade's fragile comeback. Watch the SOX index for collateral damage.",
       "verdict": null
     }
   ]
