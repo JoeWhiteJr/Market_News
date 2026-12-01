@@ -1,42 +1,42 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-30T13:01:24.791418+00:00",
-  "brief_date": "2026-11-30",
+  "generated_at": "2026-12-01T13:01:55.711487+00:00",
+  "brief_date": "2026-12-01",
   "macro_read": null,
   "headlines": [
     {
-      "id": "mm-2026-11-30-1",
-      "title": "Elon Musk's Tesla and SpaceX Near Historic $3 Trillion All-Stock Merger | WSJ",
-      "source": "youtube.com",
-      "url": "https://www.youtube.com/watch?v=PFwO7OSDOH8",
-      "published_at": "2026-11-30T12:00:00Z",
-      "summary": "Listen up — this is the tape-stopper of the week. A Tesla-SpaceX all-stock merger would be the largest corporate deal in history, reshuffling index weights, forcing passive funds to rebalance, and lighting up every EV, aerospace, and satellite name on the board. TSLA alone moves the S&P and Nasdaq meaningfully, and the arb community will be all over this from the open.",
+      "id": "mm-2026-12-01-1",
+      "title": "Stocks Rise on Report Trump Floats US Nvidia Stake: Markets Wrap",
+      "source": "bloomberg.com",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
+      "published_at": "2026-12-01T12:00:00Z",
+      "summary": "A sitting president floating a government equity stake in a single company is the kind of headline that rewires the entire tape — NVDA rips, the AI complex follows, and suddenly every chipmaker and data center play is in motion. This touches semis, cloud, defense tech, and the broader S&P in one shot. The political angle also raises regulatory and governance questions that traders will be pricing for weeks.",
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": null
+    },
+    {
+      "id": "mm-2026-12-01-2",
+      "title": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
+      "source": "biztoc.com",
+      "url": "https://biztoc.com/x/636c48f9e6eb319c",
+      "published_at": "2026-12-01T12:00:00Z",
+      "summary": "A potential SpaceX-Tesla all-stock combination would be the largest corporate merger in history — we're talking a $3+ trillion combined entity, and TSLA is moving on it right now in pre-market. The deal structure, valuation of SpaceX shares, and what Tesla holders actually receive are all live unknowns that will keep this stock volatile all week. Ripples hit EV names, aerospace, and anything Musk-adjacent.",
       "tickers": [
         "TSLA"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-11-30-2",
-      "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+      "id": "mm-2026-12-01-3",
+      "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
       "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html",
-      "published_at": "2026-11-30T12:00:00Z",
-      "summary": "Three tankers down in the Strait of Hormuz — that's roughly 20% of global seaborne oil passing through a shooting gallery. Energy names, defense contractors, and shipping stocks all get a bid on this; airlines and refiners get hit from the other side. This is the kind of headline that moves crude fast and keeps the risk-off crowd reaching for the phone.",
+      "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
+      "published_at": "2026-12-01T12:00:00Z",
+      "summary": "Cruise missiles aimed at Riyadh with a broader U.S.-Israel-Iran war already in motion — that's a Strait of Hormuz risk event that the oil market can't ignore, and energy names will feel it at the open. Defense stocks, tanker operators, and anything exposed to Gulf energy flows are all in play. The geopolitical premium on crude was already elevated; this adds another layer.",
       "tickers": [
         "USO"
-      ],
-      "sentiment": null
-    },
-    {
-      "id": "mm-2026-11-30-3",
-      "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/11/30/jensen-huang-congress-hearings-nvidia-china.html",
-      "published_at": "2026-11-30T12:00:00Z",
-      "summary": "Huang back in the chair at Nvidia is already a story, but walking into a hostile Congress over China chip smuggling is a whole different animal — this puts export controls, AI capex, and the entire semiconductor supply chain back in the crosshairs. NVDA has been trying to claw back from a 52-week hole, and a bad day on the Hill could kneecap the AI trade's fragile comeback. Watch the SOX index for collateral damage.",
-      "tickers": [
-        "NVDA"
       ],
       "sentiment": null
     }
@@ -44,26 +44,26 @@
   "top_movers": [
     {
       "rank": 1,
-      "ticker": "TSLA",
+      "ticker": "NVDA",
       "category": "single_name",
-      "title": "Elon Musk's Tesla and SpaceX Near Historic $3 Trillion All-Stock Merger | WSJ",
-      "justification": "Listen up — this is the tape-stopper of the week. A Tesla-SpaceX all-stock merger would be the largest corporate deal in history, reshuffling index weights, forcing passive funds to rebalance, and lighting up every EV, aerospace, and satellite name on the board. TSLA alone moves the S&P and Nasdaq meaningfully, and the arb community will be all over this from the open.",
+      "title": "Stocks Rise on Report Trump Floats US Nvidia Stake: Markets Wrap",
+      "justification": "A sitting president floating a government equity stake in a single company is the kind of headline that rewires the entire tape — NVDA rips, the AI complex follows, and suddenly every chipmaker and data center play is in motion. This touches semis, cloud, defense tech, and the broader S&P in one shot. The political angle also raises regulatory and governance questions that traders will be pricing for weeks.",
       "verdict": null
     },
     {
       "rank": 2,
-      "ticker": "USO",
-      "category": "geopolitical",
-      "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-      "justification": "Three tankers down in the Strait of Hormuz — that's roughly 20% of global seaborne oil passing through a shooting gallery. Energy names, defense contractors, and shipping stocks all get a bid on this; airlines and refiners get hit from the other side. This is the kind of headline that moves crude fast and keeps the risk-off crowd reaching for the phone.",
+      "ticker": "TSLA",
+      "category": "single_name",
+      "title": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
+      "justification": "A potential SpaceX-Tesla all-stock combination would be the largest corporate merger in history — we're talking a $3+ trillion combined entity, and TSLA is moving on it right now in pre-market. The deal structure, valuation of SpaceX shares, and what Tesla holders actually receive are all live unknowns that will keep this stock volatile all week. Ripples hit EV names, aerospace, and anything Musk-adjacent.",
       "verdict": null
     },
     {
       "rank": 3,
-      "ticker": "NVDA",
-      "category": "single_name",
-      "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
-      "justification": "Huang back in the chair at Nvidia is already a story, but walking into a hostile Congress over China chip smuggling is a whole different animal — this puts export controls, AI capex, and the entire semiconductor supply chain back in the crosshairs. NVDA has been trying to claw back from a 52-week hole, and a bad day on the Hill could kneecap the AI trade's fragile comeback. Watch the SOX index for collateral damage.",
+      "ticker": "USO",
+      "category": "geopolitical",
+      "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+      "justification": "Cruise missiles aimed at Riyadh with a broader U.S.-Israel-Iran war already in motion — that's a Strait of Hormuz risk event that the oil market can't ignore, and energy names will feel it at the open. Defense stocks, tanker operators, and anything exposed to Gulf energy flows are all in play. The geopolitical premium on crude was already elevated; this adds another layer.",
       "verdict": null
     }
   ]
