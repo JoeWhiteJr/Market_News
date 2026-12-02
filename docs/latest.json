@@ -1,40 +1,40 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-01T13:01:55.711487+00:00",
-  "brief_date": "2026-12-01",
+  "generated_at": "2026-12-02T11:56:29.493699+00:00",
+  "brief_date": "2026-12-02",
   "macro_read": null,
   "headlines": [
     {
-      "id": "mm-2026-12-01-1",
-      "title": "Stocks Rise on Report Trump Floats US Nvidia Stake: Markets Wrap",
+      "id": "mm-2026-12-02-1",
+      "title": "Warren Buffett, 'Oracle' of Omaha, Dies at 96",
       "source": "bloomberg.com",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/stock-market-today-dow-s-p-live-updates",
-      "published_at": "2026-12-01T12:00:00Z",
-      "summary": "A sitting president floating a government equity stake in a single company is the kind of headline that rewires the entire tape — NVDA rips, the AI complex follows, and suddenly every chipmaker and data center play is in motion. This touches semis, cloud, defense tech, and the broader S&P in one shot. The political angle also raises regulatory and governance questions that traders will be pricing for weeks.",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-oracle-of-omaha-dies-at-96-video",
+      "published_at": "2026-12-02T12:00:00Z",
+      "summary": "The death of Warren Buffett is, by any measure, a singular event in the history of modern capital markets. Berkshire Hathaway — a $1 trillion conglomerate with outsized positions in Apple, Bank of America, Coca-Cola and American Express — faces immediate questions of succession, portfolio disposition and the discount at which its shares may now trade absent the Buffett premium. The ripple effects extend to every stock he held, every sector he blessed with his imprimatur, and to the broader psychology of a market that has long treated his pronouncements as a form of secular scripture.",
+      "tickers": [
+        "BRK-B"
+      ],
+      "sentiment": null
+    },
+    {
+      "id": "mm-2026-12-02-2",
+      "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+      "published_at": "2026-12-02T12:00:00Z",
+      "summary": "This newspaper has long argued that export-control enforcement represents the single most consequential regulatory risk facing the semiconductor sector, and the admission — however carefully qualified — that Nvidia chips reached China through diversion channels is precisely the kind of disclosure that concentrates legislative minds. The stock faces potential export-licence revocations, fresh congressional scrutiny and the spectre of Commerce Department action; the entire AI supply chain, from TSMC to the hyperscalers dependent on H-series silicon, is implicated. Commerce Secretary Lutnick's refusal to testify compounds the political hazard.",
       "tickers": [
         "NVDA"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-01-2",
-      "title": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
-      "source": "biztoc.com",
-      "url": "https://biztoc.com/x/636c48f9e6eb319c",
-      "published_at": "2026-12-01T12:00:00Z",
-      "summary": "A potential SpaceX-Tesla all-stock combination would be the largest corporate merger in history — we're talking a $3+ trillion combined entity, and TSLA is moving on it right now in pre-market. The deal structure, valuation of SpaceX shares, and what Tesla holders actually receive are all live unknowns that will keep this stock volatile all week. Ripples hit EV names, aerospace, and anything Musk-adjacent.",
-      "tickers": [
-        "TSLA"
-      ],
-      "sentiment": null
-    },
-    {
-      "id": "mm-2026-12-01-3",
-      "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html",
-      "published_at": "2026-12-01T12:00:00Z",
-      "summary": "Cruise missiles aimed at Riyadh with a broader U.S.-Israel-Iran war already in motion — that's a Strait of Hormuz risk event that the oil market can't ignore, and energy names will feel it at the open. Defense stocks, tanker operators, and anything exposed to Gulf energy flows are all in play. The geopolitical premium on crude was already elevated; this adds another layer.",
+      "id": "mm-2026-12-02-3",
+      "title": "Iran says tanker catches fire after hitting sea mine in Strait of Hormuz",
+      "source": "news.google.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNU1fcDNLdUhuZlc1eXV1V2g0T3k5UHBIUEQybndLWXo0UnZ0LXlxMm1TRzRIUzZTWG9qdHVEYmZEMDlLRnQ0SVFmUTlmNjNVSDM3aWttY2g2RnZJdGdWX1d3NUtsT0pJckRwUnNRdHp2VzNHSFFsb1pvd05LMHZMcUpLbHMwUG5pMVFhX1YxV2JyVzl4TjZtSWpYOE9zaHl1Qy1RREJlaTgzRENJZmtHdHlSYy1RZFhka09OYQ?oc=5",
+      "published_at": "2026-12-02T12:00:00Z",
+      "summary": "A tanker casualty in the Strait of Hormuz — through which approximately one-fifth of global oil supply transits — is the sort of event that moves crude prices with mechanical predictability, as the Reuters report of a 1% immediate rise confirms. Combined with Iran's Revolutionary Guards threatening countermeasures against a US naval blockade and Senate Democrats moving to restrict war-funding, the risk premium on Brent and WTI is likely to remain elevated; energy equities and tanker stocks stand to benefit while airlines and petrochemical consumers face renewed margin pressure.",
       "tickers": [
         "USO"
       ],
@@ -44,26 +44,26 @@
   "top_movers": [
     {
       "rank": 1,
-      "ticker": "NVDA",
+      "ticker": "BRK-B",
       "category": "single_name",
-      "title": "Stocks Rise on Report Trump Floats US Nvidia Stake: Markets Wrap",
-      "justification": "A sitting president floating a government equity stake in a single company is the kind of headline that rewires the entire tape — NVDA rips, the AI complex follows, and suddenly every chipmaker and data center play is in motion. This touches semis, cloud, defense tech, and the broader S&P in one shot. The political angle also raises regulatory and governance questions that traders will be pricing for weeks.",
+      "title": "Warren Buffett, 'Oracle' of Omaha, Dies at 96",
+      "justification": "The death of Warren Buffett is, by any measure, a singular event in the history of modern capital markets. Berkshire Hathaway — a $1 trillion conglomerate with outsized positions in Apple, Bank of America, Coca-Cola and American Express — faces immediate questions of succession, portfolio disposition and the discount at which its shares may now trade absent the Buffett premium. The ripple effects extend to every stock he held, every sector he blessed with his imprimatur, and to the broader psychology of a market that has long treated his pronouncements as a form of secular scripture.",
       "verdict": null
     },
     {
       "rank": 2,
-      "ticker": "TSLA",
+      "ticker": "NVDA",
       "category": "single_name",
-      "title": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
-      "justification": "A potential SpaceX-Tesla all-stock combination would be the largest corporate merger in history — we're talking a $3+ trillion combined entity, and TSLA is moving on it right now in pre-market. The deal structure, valuation of SpaceX shares, and what Tesla holders actually receive are all live unknowns that will keep this stock volatile all week. Ripples hit EV names, aerospace, and anything Musk-adjacent.",
+      "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+      "justification": "This newspaper has long argued that export-control enforcement represents the single most consequential regulatory risk facing the semiconductor sector, and the admission — however carefully qualified — that Nvidia chips reached China through diversion channels is precisely the kind of disclosure that concentrates legislative minds. The stock faces potential export-licence revocations, fresh congressional scrutiny and the spectre of Commerce Department action; the entire AI supply chain, from TSMC to the hyperscalers dependent on H-series silicon, is implicated. Commerce Secretary Lutnick's refusal to testify compounds the political hazard.",
       "verdict": null
     },
     {
       "rank": 3,
       "ticker": "USO",
       "category": "geopolitical",
-      "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
-      "justification": "Cruise missiles aimed at Riyadh with a broader U.S.-Israel-Iran war already in motion — that's a Strait of Hormuz risk event that the oil market can't ignore, and energy names will feel it at the open. Defense stocks, tanker operators, and anything exposed to Gulf energy flows are all in play. The geopolitical premium on crude was already elevated; this adds another layer.",
+      "title": "Iran says tanker catches fire after hitting sea mine in Strait of Hormuz",
+      "justification": "A tanker casualty in the Strait of Hormuz — through which approximately one-fifth of global oil supply transits — is the sort of event that moves crude prices with mechanical predictability, as the Reuters report of a 1% immediate rise confirms. Combined with Iran's Revolutionary Guards threatening countermeasures against a US naval blockade and Senate Democrats moving to restrict war-funding, the risk premium on Brent and WTI is likely to remain elevated; energy equities and tanker stocks stand to benefit while airlines and petrochemical consumers face renewed margin pressure.",
       "verdict": null
     }
   ]
