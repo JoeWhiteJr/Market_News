@@ -1,40 +1,40 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-02T13:01:22.284896+00:00",
-  "brief_date": "2026-12-02",
+  "generated_at": "2026-12-03T13:01:34.287915+00:00",
+  "brief_date": "2026-12-03",
   "macro_read": null,
   "headlines": [
     {
-      "id": "mm-2026-12-02-1",
-      "title": "Warren Buffett, 'Oracle' of Omaha, Dies at 96",
+      "id": "mm-2026-12-03-1",
+      "title": "Futures Slide With Huang Testimony Ahead, Mounting Crypto Fear",
       "source": "bloomberg.com",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-02/warren-buffett-oracle-of-omaha-dies-at-96-video",
-      "published_at": "2026-12-02T12:00:00Z",
-      "summary": "The death of Warren Buffett is, by any measure, a singular event in the history of modern capital markets. Berkshire Hathaway — a $1 trillion conglomerate with outsized positions in Apple, Bank of America, Coca-Cola and American Express — faces immediate questions of succession, portfolio disposition and the discount at which its shares may now trade absent the Buffett premium. The ripple effects extend to every stock he held, every sector he blessed with his imprimatur, and to the broader psychology of a market that has long treated his pronouncements as a form of secular scripture.",
-      "tickers": [
-        "BRK-B"
-      ],
-      "sentiment": null
-    },
-    {
-      "id": "mm-2026-12-02-2",
-      "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
-      "published_at": "2026-12-02T12:00:00Z",
-      "summary": "This newspaper has long argued that export-control enforcement represents the single most consequential regulatory risk facing the semiconductor sector, and the admission — however carefully qualified — that Nvidia chips reached China through diversion channels is precisely the kind of disclosure that concentrates legislative minds. The stock faces potential export-licence revocations, fresh congressional scrutiny and the spectre of Commerce Department action; the entire AI supply chain, from TSMC to the hyperscalers dependent on H-series silicon, is implicated. Commerce Secretary Lutnick's refusal to testify compounds the political hazard.",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/futures-slide-with-huang-testimony-ahead-mounting-crypto-fear",
+      "published_at": "2026-12-03T12:00:00Z",
+      "summary": "This is the whole tape right now — Nvidia's Jensen Huang is live on Capitol Hill with contradictory testimony from his own general counsel, Bitcoin is down 13% on quantum encryption fears, and futures are sliding. That's a three-alarm fire hitting semis, crypto, and broad risk sentiment simultaneously. NVDA is the linchpin of the AI trade; when that stock wobbles, the whole tech complex feels it.",
       "tickers": [
         "NVDA"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-02-3",
-      "title": "Iran says tanker catches fire after hitting sea mine in Strait of Hormuz",
-      "source": "news.google.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNU1fcDNLdUhuZlc1eXV1V2g0T3k5UHBIUEQybndLWXo0UnZ0LXlxMm1TRzRIUzZTWG9qdHVEYmZEMDlLRnQ0SVFmUTlmNjNVSDM3aWttY2g2RnZJdGdWX1d3NUtsT0pJckRwUnNRdHp2VzNHSFFsb1pvd05LMHZMcUpLbHMwUG5pMVFhX1YxV2JyVzl4TjZtSWpYOE9zaHl1Qy1RREJlaTgzRENJZmtHdHlSYy1RZFhka09OYQ?oc=5",
-      "published_at": "2026-12-02T12:00:00Z",
-      "summary": "A tanker casualty in the Strait of Hormuz — through which approximately one-fifth of global oil supply transits — is the sort of event that moves crude prices with mechanical predictability, as the Reuters report of a 1% immediate rise confirms. Combined with Iran's Revolutionary Guards threatening countermeasures against a US naval blockade and Senate Democrats moving to restrict war-funding, the risk premium on Brent and WTI is likely to remain elevated; energy equities and tanker stocks stand to benefit while airlines and petrochemical consumers face renewed margin pressure.",
+      "id": "mm-2026-12-03-2",
+      "title": "Bitcoin plunges 13% as quantum security worries grow",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+      "published_at": "2026-12-03T12:00:00Z",
+      "summary": "A 13% single-session drop in Bitcoin is not a rounding error — that's a genuine risk-off signal that's already spilling into equities and sending money into bonds. The quantum encryption angle is new and scary enough to keep retail and institutional hands off the bid for a while. Watch the crypto-adjacent names — Coinbase, MicroStrategy, and the miners — for the collateral damage.",
+      "tickers": [
+        "BTC-USD"
+      ],
+      "sentiment": null
+    },
+    {
+      "id": "mm-2026-12-03-3",
+      "title": "Oil Falls as Traders Assess US-Iran Fighting Over Hormuz",
+      "source": "bloomberg.com",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-03/oil-falls-as-traders-assess-us-iran-fighting-over-hormuz-video",
+      "published_at": "2026-12-03T12:00:00Z",
+      "summary": "US-Iran clashes over the Strait of Hormuz at their highest intensity since summer, with the Pentagon reportedly downplaying damage to American forces — that's the kind of headline that keeps energy traders up at night. An LNG tanker already got hit in the Strait, and Iran is threatening to torch regional energy infrastructure if its own facilities are targeted. Defense names catch a bid, energy stays volatile, and the long bond gets a safe-haven look.",
       "tickers": [
         "USO"
       ],
@@ -44,26 +44,26 @@
   "top_movers": [
     {
       "rank": 1,
-      "ticker": "BRK-B",
+      "ticker": "NVDA",
       "category": "single_name",
-      "title": "Warren Buffett, 'Oracle' of Omaha, Dies at 96",
-      "justification": "The death of Warren Buffett is, by any measure, a singular event in the history of modern capital markets. Berkshire Hathaway — a $1 trillion conglomerate with outsized positions in Apple, Bank of America, Coca-Cola and American Express — faces immediate questions of succession, portfolio disposition and the discount at which its shares may now trade absent the Buffett premium. The ripple effects extend to every stock he held, every sector he blessed with his imprimatur, and to the broader psychology of a market that has long treated his pronouncements as a form of secular scripture.",
+      "title": "Futures Slide With Huang Testimony Ahead, Mounting Crypto Fear",
+      "justification": "This is the whole tape right now — Nvidia's Jensen Huang is live on Capitol Hill with contradictory testimony from his own general counsel, Bitcoin is down 13% on quantum encryption fears, and futures are sliding. That's a three-alarm fire hitting semis, crypto, and broad risk sentiment simultaneously. NVDA is the linchpin of the AI trade; when that stock wobbles, the whole tech complex feels it.",
       "verdict": null
     },
     {
       "rank": 2,
-      "ticker": "NVDA",
-      "category": "single_name",
-      "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-      "justification": "This newspaper has long argued that export-control enforcement represents the single most consequential regulatory risk facing the semiconductor sector, and the admission — however carefully qualified — that Nvidia chips reached China through diversion channels is precisely the kind of disclosure that concentrates legislative minds. The stock faces potential export-licence revocations, fresh congressional scrutiny and the spectre of Commerce Department action; the entire AI supply chain, from TSMC to the hyperscalers dependent on H-series silicon, is implicated. Commerce Secretary Lutnick's refusal to testify compounds the political hazard.",
+      "ticker": "BTC-USD",
+      "category": "crypto",
+      "title": "Bitcoin plunges 13% as quantum security worries grow",
+      "justification": "A 13% single-session drop in Bitcoin is not a rounding error — that's a genuine risk-off signal that's already spilling into equities and sending money into bonds. The quantum encryption angle is new and scary enough to keep retail and institutional hands off the bid for a while. Watch the crypto-adjacent names — Coinbase, MicroStrategy, and the miners — for the collateral damage.",
       "verdict": null
     },
     {
       "rank": 3,
       "ticker": "USO",
       "category": "geopolitical",
-      "title": "Iran says tanker catches fire after hitting sea mine in Strait of Hormuz",
-      "justification": "A tanker casualty in the Strait of Hormuz — through which approximately one-fifth of global oil supply transits — is the sort of event that moves crude prices with mechanical predictability, as the Reuters report of a 1% immediate rise confirms. Combined with Iran's Revolutionary Guards threatening countermeasures against a US naval blockade and Senate Democrats moving to restrict war-funding, the risk premium on Brent and WTI is likely to remain elevated; energy equities and tanker stocks stand to benefit while airlines and petrochemical consumers face renewed margin pressure.",
+      "title": "Oil Falls as Traders Assess US-Iran Fighting Over Hormuz",
+      "justification": "US-Iran clashes over the Strait of Hormuz at their highest intensity since summer, with the Pentagon reportedly downplaying damage to American forces — that's the kind of headline that keeps energy traders up at night. An LNG tanker already got hit in the Strait, and Iran is threatening to torch regional energy infrastructure if its own facilities are targeted. Defense names catch a bid, energy stays volatile, and the long bond gets a safe-haven look.",
       "verdict": null
     }
   ]
