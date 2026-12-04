@@ -1,42 +1,42 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T13:01:34.287915+00:00",
-  "brief_date": "2026-12-03",
+  "generated_at": "2026-12-04T13:01:41.829633+00:00",
+  "brief_date": "2026-12-04",
   "macro_read": null,
   "headlines": [
     {
-      "id": "mm-2026-12-03-1",
-      "title": "Futures Slide With Huang Testimony Ahead, Mounting Crypto Fear",
-      "source": "bloomberg.com",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-03/futures-slide-with-huang-testimony-ahead-mounting-crypto-fear",
-      "published_at": "2026-12-03T12:00:00Z",
-      "summary": "This is the whole tape right now — Nvidia's Jensen Huang is live on Capitol Hill with contradictory testimony from his own general counsel, Bitcoin is down 13% on quantum encryption fears, and futures are sliding. That's a three-alarm fire hitting semis, crypto, and broad risk sentiment simultaneously. NVDA is the linchpin of the AI trade; when that stock wobbles, the whole tech complex feels it.",
+      "id": "mm-2026-12-04-1",
+      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "published_at": "2026-12-04T12:00:00Z",
+      "summary": "This is the kind of story that rattles the whole AI trade — if OpenAI, the poster child of the boom, is missing its own internal revenue targets, every neocloud, GPU maker, and hyperscaler on the tape has to reprice its growth assumptions. Nvidia, Oracle, and the data center complex are all getting hit, and with a potential 2027 IPO on the line, the credibility damage compounds fast. The Street built a cathedral on AI spending; this is a crack in the foundation.",
       "tickers": [
         "NVDA"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-03-2",
-      "title": "Bitcoin plunges 13% as quantum security worries grow",
+      "id": "mm-2026-12-04-2",
+      "title": "Treasury yields move lower as investors await jobs data",
       "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
-      "published_at": "2026-12-03T12:00:00Z",
-      "summary": "A 13% single-session drop in Bitcoin is not a rounding error — that's a genuine risk-off signal that's already spilling into equities and sending money into bonds. The quantum encryption angle is new and scary enough to keep retail and institutional hands off the bid for a while. Watch the crypto-adjacent names — Coinbase, MicroStrategy, and the miners — for the collateral damage.",
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "published_at": "2026-12-04T12:00:00Z",
+      "summary": "Friday's November payrolls print is the last major data point before the Fed's final rate decision of 2026, and the whole market is holding its breath. A hot number keeps the hawkish Fed narrative alive and hammers the long bond; a soft print could give equities a lifeline just when the AI trade is wobbling. Every sector from housing to tech has a dog in this fight.",
       "tickers": [
-        "BTC-USD"
+        "SPY"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-03-3",
-      "title": "Oil Falls as Traders Assess US-Iran Fighting Over Hormuz",
-      "source": "bloomberg.com",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-03/oil-falls-as-traders-assess-us-iran-fighting-over-hormuz-video",
-      "published_at": "2026-12-03T12:00:00Z",
-      "summary": "US-Iran clashes over the Strait of Hormuz at their highest intensity since summer, with the Pentagon reportedly downplaying damage to American forces — that's the kind of headline that keeps energy traders up at night. An LNG tanker already got hit in the Strait, and Iran is threatening to torch regional energy infrastructure if its own facilities are targeted. Defense names catch a bid, energy stays volatile, and the long bond gets a safe-haven look.",
+      "id": "mm-2026-12-04-3",
+      "title": "Tesla and SpaceX aiming to complete merger by Christmas, sources tell CNBC",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+      "published_at": "2026-12-04T12:00:00Z",
+      "summary": "A Tesla-SpaceX deal would be one of the most complex and controversial corporate transactions in memory — SpaceX is private, the valuation math is a nightmare, and minority Tesla shareholders are already sharpening their pitchforks. The Tesla chair walked it back at the shareholder meeting, but 'heated negotiations' with a Christmas deadline keeps this on the front burner and TSLA shares in a blender. Regulatory and governance risk here is enormous on both sides of the Atlantic.",
       "tickers": [
-        "USO"
+        "TSLA"
       ],
       "sentiment": null
     }
@@ -46,24 +46,24 @@
       "rank": 1,
       "ticker": "NVDA",
       "category": "single_name",
-      "title": "Futures Slide With Huang Testimony Ahead, Mounting Crypto Fear",
-      "justification": "This is the whole tape right now — Nvidia's Jensen Huang is live on Capitol Hill with contradictory testimony from his own general counsel, Bitcoin is down 13% on quantum encryption fears, and futures are sliding. That's a three-alarm fire hitting semis, crypto, and broad risk sentiment simultaneously. NVDA is the linchpin of the AI trade; when that stock wobbles, the whole tech complex feels it.",
+      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+      "justification": "This is the kind of story that rattles the whole AI trade — if OpenAI, the poster child of the boom, is missing its own internal revenue targets, every neocloud, GPU maker, and hyperscaler on the tape has to reprice its growth assumptions. Nvidia, Oracle, and the data center complex are all getting hit, and with a potential 2027 IPO on the line, the credibility damage compounds fast. The Street built a cathedral on AI spending; this is a crack in the foundation.",
       "verdict": null
     },
     {
       "rank": 2,
-      "ticker": "BTC-USD",
-      "category": "crypto",
-      "title": "Bitcoin plunges 13% as quantum security worries grow",
-      "justification": "A 13% single-session drop in Bitcoin is not a rounding error — that's a genuine risk-off signal that's already spilling into equities and sending money into bonds. The quantum encryption angle is new and scary enough to keep retail and institutional hands off the bid for a while. Watch the crypto-adjacent names — Coinbase, MicroStrategy, and the miners — for the collateral damage.",
+      "ticker": "SPY",
+      "category": "macro",
+      "title": "Treasury yields move lower as investors await jobs data",
+      "justification": "Friday's November payrolls print is the last major data point before the Fed's final rate decision of 2026, and the whole market is holding its breath. A hot number keeps the hawkish Fed narrative alive and hammers the long bond; a soft print could give equities a lifeline just when the AI trade is wobbling. Every sector from housing to tech has a dog in this fight.",
       "verdict": null
     },
     {
       "rank": 3,
-      "ticker": "USO",
-      "category": "geopolitical",
-      "title": "Oil Falls as Traders Assess US-Iran Fighting Over Hormuz",
-      "justification": "US-Iran clashes over the Strait of Hormuz at their highest intensity since summer, with the Pentagon reportedly downplaying damage to American forces — that's the kind of headline that keeps energy traders up at night. An LNG tanker already got hit in the Strait, and Iran is threatening to torch regional energy infrastructure if its own facilities are targeted. Defense names catch a bid, energy stays volatile, and the long bond gets a safe-haven look.",
+      "ticker": "TSLA",
+      "category": "single_name",
+      "title": "Tesla and SpaceX aiming to complete merger by Christmas, sources tell CNBC",
+      "justification": "A Tesla-SpaceX deal would be one of the most complex and controversial corporate transactions in memory — SpaceX is private, the valuation math is a nightmare, and minority Tesla shareholders are already sharpening their pitchforks. The Tesla chair walked it back at the shareholder meeting, but 'heated negotiations' with a Christmas deadline keeps this on the front burner and TSLA shares in a blender. Regulatory and governance risk here is enormous on both sides of the Atlantic.",
       "verdict": null
     }
   ]
