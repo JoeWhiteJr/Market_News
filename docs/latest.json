@@ -1,40 +1,40 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-04T13:01:41.829633+00:00",
-  "brief_date": "2026-12-04",
+  "generated_at": "2026-12-07T13:01:34.691718+00:00",
+  "brief_date": "2026-12-07",
   "macro_read": null,
   "headlines": [
     {
-      "id": "mm-2026-12-04-1",
-      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
-      "published_at": "2026-12-04T12:00:00Z",
-      "summary": "This is the kind of story that rattles the whole AI trade — if OpenAI, the poster child of the boom, is missing its own internal revenue targets, every neocloud, GPU maker, and hyperscaler on the tape has to reprice its growth assumptions. Nvidia, Oracle, and the data center complex are all getting hit, and with a potential 2027 IPO on the line, the credibility damage compounds fast. The Street built a cathedral on AI spending; this is a crack in the foundation.",
+      "id": "mm-2026-12-07-1",
+      "title": "Will Nvidia Stock Keep Falling or Rebound Soon? Late Filing, Senate Scrutiny and CEO Turmoil Cloud Outlook",
+      "source": "ibtimes.com.au",
+      "url": "https://www.ibtimes.com.au/nvidia-shares-fall-delayed-regulatory-filing-1879860",
+      "published_at": "2026-12-07T12:00:00Z",
+      "summary": "Listen up — when the biggest chip name on the tape misses its 10-Q deadline AND the CEO is getting grilled on Capitol Hill AND the DOJ is sniffing around his inner circle, that's not noise, that's a five-alarm fire. NVDA is the linchpin of the entire AI trade, so when it wobbles, semis, hyperscalers, and the whole tech complex feel it. The filing deadline falling on Fed day Wednesday is the kind of double-barreled event that keeps risk desks up at night.",
       "tickers": [
         "NVDA"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-04-2",
-      "title": "Treasury yields move lower as investors await jobs data",
+      "id": "mm-2026-12-07-2",
+      "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
       "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
-      "published_at": "2026-12-04T12:00:00Z",
-      "summary": "Friday's November payrolls print is the last major data point before the Fed's final rate decision of 2026, and the whole market is holding its breath. A hot number keeps the hawkish Fed narrative alive and hammers the long bond; a soft print could give equities a lifeline just when the AI trade is wobbling. Every sector from housing to tech has a dog in this fight.",
+      "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
+      "published_at": "2026-12-07T12:00:00Z",
+      "summary": "Retatrutide just beat Lilly's own Zepbound head-to-head in a late-stage trial — that's the kind of data that moves the tape hard and fast. This reshuffles the entire GLP-1 pecking order: LLY gets a fresh catalyst, while Novo Nordisk's Wegovy franchise takes a shot across the bow. Ripples hit everything from food companies to plus-size retail to medical device makers — the obesity trade is the widest-reaching single-drug story on the Street right now.",
       "tickers": [
-        "SPY"
+        "LLY"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-04-3",
-      "title": "Tesla and SpaceX aiming to complete merger by Christmas, sources tell CNBC",
+      "id": "mm-2026-12-07-3",
+      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
       "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-      "published_at": "2026-12-04T12:00:00Z",
-      "summary": "A Tesla-SpaceX deal would be one of the most complex and controversial corporate transactions in memory — SpaceX is private, the valuation math is a nightmare, and minority Tesla shareholders are already sharpening their pitchforks. The Tesla chair walked it back at the shareholder meeting, but 'heated negotiations' with a Christmas deadline keeps this on the front burner and TSLA shares in a blender. Regulatory and governance risk here is enormous on both sides of the Atlantic.",
+      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+      "published_at": "2026-12-07T12:00:00Z",
+      "summary": "The deal that had retail traders dreaming of a SpaceX-Tesla super-entity is dead, and TSLA is sliding on the news — when the merger premium evaporates, so does a chunk of the bid. This also throws cold water on the SpaceX-shares-in-Trump-Accounts narrative that Musk was hyping just days ago. Watch TSLA options vol spike; this is a single-name event but Musk's empire is so intertwined with market sentiment that the ripple is broader than usual.",
       "tickers": [
         "TSLA"
       ],
@@ -46,24 +46,24 @@
       "rank": 1,
       "ticker": "NVDA",
       "category": "single_name",
-      "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-      "justification": "This is the kind of story that rattles the whole AI trade — if OpenAI, the poster child of the boom, is missing its own internal revenue targets, every neocloud, GPU maker, and hyperscaler on the tape has to reprice its growth assumptions. Nvidia, Oracle, and the data center complex are all getting hit, and with a potential 2027 IPO on the line, the credibility damage compounds fast. The Street built a cathedral on AI spending; this is a crack in the foundation.",
+      "title": "Will Nvidia Stock Keep Falling or Rebound Soon? Late Filing, Senate Scrutiny and CEO Turmoil Cloud Outlook",
+      "justification": "Listen up — when the biggest chip name on the tape misses its 10-Q deadline AND the CEO is getting grilled on Capitol Hill AND the DOJ is sniffing around his inner circle, that's not noise, that's a five-alarm fire. NVDA is the linchpin of the entire AI trade, so when it wobbles, semis, hyperscalers, and the whole tech complex feel it. The filing deadline falling on Fed day Wednesday is the kind of double-barreled event that keeps risk desks up at night.",
       "verdict": null
     },
     {
       "rank": 2,
-      "ticker": "SPY",
-      "category": "macro",
-      "title": "Treasury yields move lower as investors await jobs data",
-      "justification": "Friday's November payrolls print is the last major data point before the Fed's final rate decision of 2026, and the whole market is holding its breath. A hot number keeps the hawkish Fed narrative alive and hammers the long bond; a soft print could give equities a lifeline just when the AI trade is wobbling. Every sector from housing to tech has a dog in this fight.",
+      "ticker": "LLY",
+      "category": "single_name",
+      "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
+      "justification": "Retatrutide just beat Lilly's own Zepbound head-to-head in a late-stage trial — that's the kind of data that moves the tape hard and fast. This reshuffles the entire GLP-1 pecking order: LLY gets a fresh catalyst, while Novo Nordisk's Wegovy franchise takes a shot across the bow. Ripples hit everything from food companies to plus-size retail to medical device makers — the obesity trade is the widest-reaching single-drug story on the Street right now.",
       "verdict": null
     },
     {
       "rank": 3,
       "ticker": "TSLA",
       "category": "single_name",
-      "title": "Tesla and SpaceX aiming to complete merger by Christmas, sources tell CNBC",
-      "justification": "A Tesla-SpaceX deal would be one of the most complex and controversial corporate transactions in memory — SpaceX is private, the valuation math is a nightmare, and minority Tesla shareholders are already sharpening their pitchforks. The Tesla chair walked it back at the shareholder meeting, but 'heated negotiations' with a Christmas deadline keeps this on the front burner and TSLA shares in a blender. Regulatory and governance risk here is enormous on both sides of the Atlantic.",
+      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+      "justification": "The deal that had retail traders dreaming of a SpaceX-Tesla super-entity is dead, and TSLA is sliding on the news — when the merger premium evaporates, so does a chunk of the bid. This also throws cold water on the SpaceX-shares-in-Trump-Accounts narrative that Musk was hyping just days ago. Watch TSLA options vol spike; this is a single-name event but Musk's empire is so intertwined with market sentiment that the ripple is broader than usual.",
       "verdict": null
     }
   ]
