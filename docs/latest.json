@@ -1,42 +1,42 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-07T13:01:34.691718+00:00",
-  "brief_date": "2026-12-07",
+  "generated_at": "2026-12-08T13:01:39.151165+00:00",
+  "brief_date": "2026-12-08",
   "macro_read": null,
   "headlines": [
     {
-      "id": "mm-2026-12-07-1",
-      "title": "Will Nvidia Stock Keep Falling or Rebound Soon? Late Filing, Senate Scrutiny and CEO Turmoil Cloud Outlook",
-      "source": "ibtimes.com.au",
-      "url": "https://www.ibtimes.com.au/nvidia-shares-fall-delayed-regulatory-filing-1879860",
-      "published_at": "2026-12-07T12:00:00Z",
-      "summary": "Listen up — when the biggest chip name on the tape misses its 10-Q deadline AND the CEO is getting grilled on Capitol Hill AND the DOJ is sniffing around his inner circle, that's not noise, that's a five-alarm fire. NVDA is the linchpin of the entire AI trade, so when it wobbles, semis, hyperscalers, and the whole tech complex feel it. The filing deadline falling on Fed day Wednesday is the kind of double-barreled event that keeps risk desks up at night.",
+      "id": "mm-2026-12-08-1",
+      "title": "The Fed is poised to raise rates again. The bigger question is how high they'll go.",
+      "source": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/economy/article/the-fed-is-set-to-raise-rates-this-week-its-next-move-is-less-clear-120000855.html",
+      "published_at": "2026-12-08T12:00:00Z",
+      "summary": "This is the whole tape right here — a Fed hike is baked in, but the dot plot and Warsh's press conference are where the real fireworks happen. Every sector from bonds to growth stocks to gold is repricing around the terminal rate question, and with inflation running hotter than expected, the Street is nervous the long bond hasn't found its floor yet. Macro is my weakest category historically, so I'm keeping the score honest, but this week's FOMC is the undisputed center of gravity for every asset class.",
+      "tickers": [
+        "SPY"
+      ],
+      "sentiment": null
+    },
+    {
+      "id": "mm-2026-12-08-2",
+      "title": "Nvidia Shares Fall 8% After Company Delays Quarterly Filing With SEC",
+      "source": "naturalnews.com",
+      "url": "https://www.naturalnews.com/2026-12-07-nvidia-shares-fall-delays-quartely-filing-sec.html",
+      "published_at": "2026-12-08T12:00:00Z",
+      "summary": "When the most important chip stock on the planet delays its SEC filing, the whole AI trade gets a cold — and right now that cold is spreading to AMD, Microsoft, and every data center name on the board. The congressional hearing overhang, the China export control scrutiny, and now an accounting delay is a three-alarm fire for sentiment in the sector that's been carrying the market all year. Single-name is where I've had my best hit rate, and NVDA moving markets is about as close to a sure thing as this business gets.",
       "tickers": [
         "NVDA"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-07-2",
-      "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html",
-      "published_at": "2026-12-07T12:00:00Z",
-      "summary": "Retatrutide just beat Lilly's own Zepbound head-to-head in a late-stage trial — that's the kind of data that moves the tape hard and fast. This reshuffles the entire GLP-1 pecking order: LLY gets a fresh catalyst, while Novo Nordisk's Wegovy franchise takes a shot across the bow. Ripples hit everything from food companies to plus-size retail to medical device makers — the obesity trade is the widest-reaching single-drug story on the Street right now.",
+      "id": "mm-2026-12-08-3",
+      "title": "Iran says four oil tankers hit mines, caught fire in Strait of Hormuz",
+      "source": "news.google.com",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMTF4Wm9JVnVjMWJ4c3VBWm5UMzduMVpPMUkzRnZsVVRSbHlTTmg2S191cUJ1cXhSWnRXdGlscWxreFluMG1OSnRzWmtuaERRVUJkMzdsRGhCNm9mcjQ5dG9xX09ldGlfLWxfTjIwMlVvT1h5RHl0Zm83cXdoM1ZjTzBHdWpWRjNKbXIwRmtBcV9fMUVwYUhlLWhUdTVVSTY2ZS1DbWtmSQ?oc=5",
+      "published_at": "2026-12-08T12:00:00Z",
+      "summary": "Four tankers on fire in the Strait of Hormuz is not a drill — roughly 20% of global oil supply transits that chokepoint, and mines in the water means shipping rates and risk premiums are spiking before the open. Energy names, defense contractors, and tanker stocks all get a bid while airlines and refiners feel the squeeze on the other side. Geopolitical stories have been hit-or-miss in my track record, but a kinetic event directly on the world's most critical oil artery is the kind of thing that moves crude before you finish your coffee.",
       "tickers": [
-        "LLY"
-      ],
-      "sentiment": null
-    },
-    {
-      "id": "mm-2026-12-07-3",
-      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
-      "published_at": "2026-12-07T12:00:00Z",
-      "summary": "The deal that had retail traders dreaming of a SpaceX-Tesla super-entity is dead, and TSLA is sliding on the news — when the merger premium evaporates, so does a chunk of the bid. This also throws cold water on the SpaceX-shares-in-Trump-Accounts narrative that Musk was hyping just days ago. Watch TSLA options vol spike; this is a single-name event but Musk's empire is so intertwined with market sentiment that the ripple is broader than usual.",
-      "tickers": [
-        "TSLA"
+        "USO"
       ],
       "sentiment": null
     }
@@ -44,26 +44,26 @@
   "top_movers": [
     {
       "rank": 1,
-      "ticker": "NVDA",
-      "category": "single_name",
-      "title": "Will Nvidia Stock Keep Falling or Rebound Soon? Late Filing, Senate Scrutiny and CEO Turmoil Cloud Outlook",
-      "justification": "Listen up — when the biggest chip name on the tape misses its 10-Q deadline AND the CEO is getting grilled on Capitol Hill AND the DOJ is sniffing around his inner circle, that's not noise, that's a five-alarm fire. NVDA is the linchpin of the entire AI trade, so when it wobbles, semis, hyperscalers, and the whole tech complex feel it. The filing deadline falling on Fed day Wednesday is the kind of double-barreled event that keeps risk desks up at night.",
+      "ticker": "SPY",
+      "category": "macro",
+      "title": "The Fed is poised to raise rates again. The bigger question is how high they'll go.",
+      "justification": "This is the whole tape right here — a Fed hike is baked in, but the dot plot and Warsh's press conference are where the real fireworks happen. Every sector from bonds to growth stocks to gold is repricing around the terminal rate question, and with inflation running hotter than expected, the Street is nervous the long bond hasn't found its floor yet. Macro is my weakest category historically, so I'm keeping the score honest, but this week's FOMC is the undisputed center of gravity for every asset class.",
       "verdict": null
     },
     {
       "rank": 2,
-      "ticker": "LLY",
+      "ticker": "NVDA",
       "category": "single_name",
-      "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
-      "justification": "Retatrutide just beat Lilly's own Zepbound head-to-head in a late-stage trial — that's the kind of data that moves the tape hard and fast. This reshuffles the entire GLP-1 pecking order: LLY gets a fresh catalyst, while Novo Nordisk's Wegovy franchise takes a shot across the bow. Ripples hit everything from food companies to plus-size retail to medical device makers — the obesity trade is the widest-reaching single-drug story on the Street right now.",
+      "title": "Nvidia Shares Fall 8% After Company Delays Quarterly Filing With SEC",
+      "justification": "When the most important chip stock on the planet delays its SEC filing, the whole AI trade gets a cold — and right now that cold is spreading to AMD, Microsoft, and every data center name on the board. The congressional hearing overhang, the China export control scrutiny, and now an accounting delay is a three-alarm fire for sentiment in the sector that's been carrying the market all year. Single-name is where I've had my best hit rate, and NVDA moving markets is about as close to a sure thing as this business gets.",
       "verdict": null
     },
     {
       "rank": 3,
-      "ticker": "TSLA",
-      "category": "single_name",
-      "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-      "justification": "The deal that had retail traders dreaming of a SpaceX-Tesla super-entity is dead, and TSLA is sliding on the news — when the merger premium evaporates, so does a chunk of the bid. This also throws cold water on the SpaceX-shares-in-Trump-Accounts narrative that Musk was hyping just days ago. Watch TSLA options vol spike; this is a single-name event but Musk's empire is so intertwined with market sentiment that the ripple is broader than usual.",
+      "ticker": "USO",
+      "category": "geopolitical",
+      "title": "Iran says four oil tankers hit mines, caught fire in Strait of Hormuz",
+      "justification": "Four tankers on fire in the Strait of Hormuz is not a drill — roughly 20% of global oil supply transits that chokepoint, and mines in the water means shipping rates and risk premiums are spiking before the open. Energy names, defense contractors, and tanker stocks all get a bid while airlines and refiners feel the squeeze on the other side. Geopolitical stories have been hit-or-miss in my track record, but a kinetic event directly on the world's most critical oil artery is the kind of thing that moves crude before you finish your coffee.",
       "verdict": null
     }
   ]
