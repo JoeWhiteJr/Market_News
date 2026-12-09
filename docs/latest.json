@@ -1,40 +1,40 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T13:01:39.151165+00:00",
-  "brief_date": "2026-12-08",
+  "generated_at": "2026-12-09T13:01:44.075131+00:00",
+  "brief_date": "2026-12-09",
   "macro_read": null,
   "headlines": [
     {
-      "id": "mm-2026-12-08-1",
-      "title": "The Fed is poised to raise rates again. The bigger question is how high they'll go.",
-      "source": "finance.yahoo.com",
-      "url": "https://finance.yahoo.com/economy/article/the-fed-is-set-to-raise-rates-this-week-its-next-move-is-less-clear-120000855.html",
-      "published_at": "2026-12-08T12:00:00Z",
-      "summary": "This is the whole tape right here — a Fed hike is baked in, but the dot plot and Warsh's press conference are where the real fireworks happen. Every sector from bonds to growth stocks to gold is repricing around the terminal rate question, and with inflation running hotter than expected, the Street is nervous the long bond hasn't found its floor yet. Macro is my weakest category historically, so I'm keeping the score honest, but this week's FOMC is the undisputed center of gravity for every asset class.",
+      "id": "mm-2026-12-09-1",
+      "title": "Trump Demands Fed Governors Cut Rates in Reported Email",
+      "source": "bloomberg.com",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-09/trump-demands-fed-governors-cut-rates-in-reported-email-video",
+      "published_at": "2026-12-09T12:00:00Z",
+      "summary": "EXPLOSIVE! Trump reportedly emailed Fed Board members DIRECTLY demanding rate cuts — on the eve of a widely expected rate HIKE. This is unprecedented executive pressure on central bank independence, and markets are already flinching: futures down, bonds rattled, dollar swinging. Every single asset class feels this one — equities, rates, FX, gold. The Fed decision drops TOMORROW and now it's a political thunderclap too.",
       "tickers": [
         "SPY"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-08-2",
-      "title": "Nvidia Shares Fall 8% After Company Delays Quarterly Filing With SEC",
-      "source": "naturalnews.com",
-      "url": "https://www.naturalnews.com/2026-12-07-nvidia-shares-fall-delays-quartely-filing-sec.html",
-      "published_at": "2026-12-08T12:00:00Z",
-      "summary": "When the most important chip stock on the planet delays its SEC filing, the whole AI trade gets a cold — and right now that cold is spreading to AMD, Microsoft, and every data center name on the board. The congressional hearing overhang, the China export control scrutiny, and now an accounting delay is a three-alarm fire for sentiment in the sector that's been carrying the market all year. Single-name is where I've had my best hit rate, and NVDA moving markets is about as close to a sure thing as this business gets.",
+      "id": "mm-2026-12-09-2",
+      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+      "published_at": "2026-12-09T12:00:00Z",
+      "summary": "BOOM — a DOJ criminal indictment lands on Nvidia's doorstep! First-ever prosecution for GPU smuggling to China hits NVDA right as the stock is already in the penalty box, its 10-Q is overdue, and S&P is reviewing its credit rating. This is a TRIPLE threat: legal, regulatory, AND governance risk all firing at once. Semiconductor sector, AI trade, and export-control stocks like ASML all feel the shockwave.",
       "tickers": [
         "NVDA"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-08-3",
-      "title": "Iran says four oil tankers hit mines, caught fire in Strait of Hormuz",
+      "id": "mm-2026-12-09-3",
+      "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
       "source": "news.google.com",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMTF4Wm9JVnVjMWJ4c3VBWm5UMzduMVpPMUkzRnZsVVRSbHlTTmg2S191cUJ1cXhSWnRXdGlscWxreFluMG1OSnRzWmtuaERRVUJkMzdsRGhCNm9mcjQ5dG9xX09ldGlfLWxfTjIwMlVvT1h5RHl0Zm83cXdoM1ZjTzBHdWpWRjNKbXIwRmtBcV9fMUVwYUhlLWhUdTVVSTY2ZS1DbWtmSQ?oc=5",
-      "published_at": "2026-12-08T12:00:00Z",
-      "summary": "Four tankers on fire in the Strait of Hormuz is not a drill — roughly 20% of global oil supply transits that chokepoint, and mines in the water means shipping rates and risk premiums are spiking before the open. Energy names, defense contractors, and tanker stocks all get a bid while airlines and refiners feel the squeeze on the other side. Geopolitical stories have been hit-or-miss in my track record, but a kinetic event directly on the world's most critical oil artery is the kind of thing that moves crude before you finish your coffee.",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWEV1aXA3TU5DQUFzbmVsbXQtejd2ejZESEwzalVwN24ycWR2Qmx5YldPQ0hPYzJHbm01MkdsWFhKcHBPVllqUEhVT1VNcFpnQW9ZNmFoX3RwT0J1VllhVl9MdWMyTTU4cjhWbHpJZnBKQ1AxV0t5NFNhQlNUanV1M2hHOVEwTnFBYnp5eXpEc0ZCdmYwY3RhOWJYU1NCZkZSU2ZkWEhCSzZsV3ZzckJKdjN5cFB6SFgzNVVLbmZDbkxZb3NfSW5SU0h2VnB6UQ?oc=5",
+      "published_at": "2026-12-09T12:00:00Z",
+      "summary": "A Houthi projectile STRUCK the Kingdom Centre tower in Riyadh — one of Saudi Arabia's most iconic landmarks — injuring 13 people. This is a massive escalation in Middle East conflict right as the U.S. is convening emergency oil trader talks about Hormuz shipping security. Energy markets are on a hair trigger: oil supply risk, airline rerouting costs, and defense stocks all in play. Boo-yah, this is the kind of geopolitical shock that moves crude FAST.",
       "tickers": [
         "USO"
       ],
@@ -46,24 +46,24 @@
       "rank": 1,
       "ticker": "SPY",
       "category": "macro",
-      "title": "The Fed is poised to raise rates again. The bigger question is how high they'll go.",
-      "justification": "This is the whole tape right here — a Fed hike is baked in, but the dot plot and Warsh's press conference are where the real fireworks happen. Every sector from bonds to growth stocks to gold is repricing around the terminal rate question, and with inflation running hotter than expected, the Street is nervous the long bond hasn't found its floor yet. Macro is my weakest category historically, so I'm keeping the score honest, but this week's FOMC is the undisputed center of gravity for every asset class.",
+      "title": "Trump Demands Fed Governors Cut Rates in Reported Email",
+      "justification": "EXPLOSIVE! Trump reportedly emailed Fed Board members DIRECTLY demanding rate cuts — on the eve of a widely expected rate HIKE. This is unprecedented executive pressure on central bank independence, and markets are already flinching: futures down, bonds rattled, dollar swinging. Every single asset class feels this one — equities, rates, FX, gold. The Fed decision drops TOMORROW and now it's a political thunderclap too.",
       "verdict": null
     },
     {
       "rank": 2,
       "ticker": "NVDA",
       "category": "single_name",
-      "title": "Nvidia Shares Fall 8% After Company Delays Quarterly Filing With SEC",
-      "justification": "When the most important chip stock on the planet delays its SEC filing, the whole AI trade gets a cold — and right now that cold is spreading to AMD, Microsoft, and every data center name on the board. The congressional hearing overhang, the China export control scrutiny, and now an accounting delay is a three-alarm fire for sentiment in the sector that's been carrying the market all year. Single-name is where I've had my best hit rate, and NVDA moving markets is about as close to a sure thing as this business gets.",
+      "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+      "justification": "BOOM — a DOJ criminal indictment lands on Nvidia's doorstep! First-ever prosecution for GPU smuggling to China hits NVDA right as the stock is already in the penalty box, its 10-Q is overdue, and S&P is reviewing its credit rating. This is a TRIPLE threat: legal, regulatory, AND governance risk all firing at once. Semiconductor sector, AI trade, and export-control stocks like ASML all feel the shockwave.",
       "verdict": null
     },
     {
       "rank": 3,
       "ticker": "USO",
       "category": "geopolitical",
-      "title": "Iran says four oil tankers hit mines, caught fire in Strait of Hormuz",
-      "justification": "Four tankers on fire in the Strait of Hormuz is not a drill — roughly 20% of global oil supply transits that chokepoint, and mines in the water means shipping rates and risk premiums are spiking before the open. Energy names, defense contractors, and tanker stocks all get a bid while airlines and refiners feel the squeeze on the other side. Geopolitical stories have been hit-or-miss in my track record, but a kinetic event directly on the world's most critical oil artery is the kind of thing that moves crude before you finish your coffee.",
+      "title": "Saudi Kingdom Tower damaged, 13 injured in latest Houthi attack on a Riyadh landmark",
+      "justification": "A Houthi projectile STRUCK the Kingdom Centre tower in Riyadh — one of Saudi Arabia's most iconic landmarks — injuring 13 people. This is a massive escalation in Middle East conflict right as the U.S. is convening emergency oil trader talks about Hormuz shipping security. Energy markets are on a hair trigger: oil supply risk, airline rerouting costs, and defense stocks all in play. Boo-yah, this is the kind of geopolitical shock that moves crude FAST.",
       "verdict": null
     }
   ]
