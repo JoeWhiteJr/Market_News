@@ -1,42 +1,42 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-10T13:01:35.713647+00:00",
-  "brief_date": "2026-12-10",
+  "generated_at": "2026-12-11T13:01:39.184534+00:00",
+  "brief_date": "2026-12-11",
   "macro_read": null,
   "headlines": [
     {
-      "id": "mm-2026-12-10-1",
-      "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
-      "published_at": "2026-12-10T12:00:00Z",
-      "summary": "Listen up — this is the kind of filing that moves the whole tape. Nvidia disclosing active SEC, DOJ, and Commerce investigations tied to export controls and a mystery customer isn't a footnote, it's a flashing red light for the entire semiconductor complex. NVDA, AVGO, AMD, and the SOX index all feel this; when the world's most important chip company has three federal agencies knocking, the AI trade gets repriced fast.",
+      "id": "mm-2026-12-11-1",
+      "title": "Nvidia's $952 Billion Rally Fades as Markets Turn",
+      "source": "bloomberg.com",
+      "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/nvidia-s-952-billion-rally-fades-as-markets-turn",
+      "published_at": "2026-12-11T12:00:00Z",
+      "summary": "Nearly a trillion dollars in market cap gone since Jensen Huang's return — that's not a dip, that's a crater. NVDA is the linchpin of the entire AI trade, so when it cracks, it drags semis, cloud names, and the broader tape down with it. The 10-Q filing cleared one overhang but the China chip scandal, Capitol Hill heat, and AI financing stress are still live wires.",
       "tickers": [
         "NVDA"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-10-2",
-      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html",
-      "published_at": "2026-12-10T12:00:00Z",
-      "summary": "The Fed just hiked another 25 bips and Warsh is signaling two more next year — that's the long bond's problem and every rate-sensitive equity's problem too. Financials, REITs, housing, and growth stocks all have to reprice against a higher-for-longer backdrop, and with Trump publicly leaning on the Fed, the political noise adds another layer of uncertainty the market hates. Wall Street economists are already split on whether it's one more hike or three — that kind of disagreement keeps volatility bid.",
+      "id": "mm-2026-12-11-2",
+      "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
+      "source": "news.google.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+      "published_at": "2026-12-11T12:00:00Z",
+      "summary": "A 5% single-session drop in crude is the kind of move that reshuffles the whole energy sector in one afternoon — energy stocks, refiners, tanker names, all getting repriced fast. The geopolitical catalyst here is real: a House vote to end the Iran war plus Netanyahu losing power simultaneously is a genuine de-escalation signal that the tape is taking seriously. Watch USO, XLE, and the broader inflation picture since cheaper oil gives the Fed a little breathing room.",
       "tickers": [
-        "SPY"
+        "USO"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-10-3",
-      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
-      "published_at": "2026-12-10T12:00:00Z",
-      "summary": "245% AI chip revenue growth and guidance that has analysts whispering SpaceX as the mystery hyperscaler client — Broadcom just handed the bulls a lifeline on a day when the AI trade needed one badly. AVGO's beat ripples through the whole semiconductor supply chain: Marvell, Arista, and the custom ASIC names all get a bid when Broadcom prints numbers like this. The stock rising into a hawkish Fed and an Nvidia scandal tells you how strong this print really is.",
+      "id": "mm-2026-12-11-3",
+      "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+      "source": "marketwatch.com",
+      "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+      "published_at": "2026-12-11T12:00:00Z",
+      "summary": "The Fed's hawkish 2027 dot plot is now colliding with a stressed AI financing ecosystem — Nscale pausing construction, CoreWeave cracking, $107 billion in private credit coming due next year — and the credit market is starting to whisper what equity bulls don't want to hear. When the long bond rallies for safety while only 29 S&P 500 stocks go green on a Thursday, that's not noise, that's a message. This is the macro story tying the whole selloff together.",
       "tickers": [
-        "AVGO"
+        "SPY"
       ],
       "sentiment": null
     }
@@ -46,24 +46,24 @@
       "rank": 1,
       "ticker": "NVDA",
       "category": "single_name",
-      "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-      "justification": "Listen up — this is the kind of filing that moves the whole tape. Nvidia disclosing active SEC, DOJ, and Commerce investigations tied to export controls and a mystery customer isn't a footnote, it's a flashing red light for the entire semiconductor complex. NVDA, AVGO, AMD, and the SOX index all feel this; when the world's most important chip company has three federal agencies knocking, the AI trade gets repriced fast.",
+      "title": "Nvidia's $952 Billion Rally Fades as Markets Turn",
+      "justification": "Nearly a trillion dollars in market cap gone since Jensen Huang's return — that's not a dip, that's a crater. NVDA is the linchpin of the entire AI trade, so when it cracks, it drags semis, cloud names, and the broader tape down with it. The 10-Q filing cleared one overhang but the China chip scandal, Capitol Hill heat, and AI financing stress are still live wires.",
       "verdict": null
     },
     {
       "rank": 2,
-      "ticker": "SPY",
-      "category": "macro",
-      "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-      "justification": "The Fed just hiked another 25 bips and Warsh is signaling two more next year — that's the long bond's problem and every rate-sensitive equity's problem too. Financials, REITs, housing, and growth stocks all have to reprice against a higher-for-longer backdrop, and with Trump publicly leaning on the Fed, the political noise adds another layer of uncertainty the market hates. Wall Street economists are already split on whether it's one more hike or three — that kind of disagreement keeps volatility bid.",
+      "ticker": "USO",
+      "category": "geopolitical",
+      "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
+      "justification": "A 5% single-session drop in crude is the kind of move that reshuffles the whole energy sector in one afternoon — energy stocks, refiners, tanker names, all getting repriced fast. The geopolitical catalyst here is real: a House vote to end the Iran war plus Netanyahu losing power simultaneously is a genuine de-escalation signal that the tape is taking seriously. Watch USO, XLE, and the broader inflation picture since cheaper oil gives the Fed a little breathing room.",
       "verdict": null
     },
     {
       "rank": 3,
-      "ticker": "AVGO",
-      "category": "single_name",
-      "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-      "justification": "245% AI chip revenue growth and guidance that has analysts whispering SpaceX as the mystery hyperscaler client — Broadcom just handed the bulls a lifeline on a day when the AI trade needed one badly. AVGO's beat ripples through the whole semiconductor supply chain: Marvell, Arista, and the custom ASIC names all get a bid when Broadcom prints numbers like this. The stock rising into a hawkish Fed and an Nvidia scandal tells you how strong this print really is.",
+      "ticker": "SPY",
+      "category": "macro",
+      "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+      "justification": "The Fed's hawkish 2027 dot plot is now colliding with a stressed AI financing ecosystem — Nscale pausing construction, CoreWeave cracking, $107 billion in private credit coming due next year — and the credit market is starting to whisper what equity bulls don't want to hear. When the long bond rallies for safety while only 29 S&P 500 stocks go green on a Thursday, that's not noise, that's a message. This is the macro story tying the whole selloff together.",
       "verdict": null
     }
   ]
