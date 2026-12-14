@@ -1,42 +1,42 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-11T13:01:39.184534+00:00",
-  "brief_date": "2026-12-11",
+  "generated_at": "2026-12-14T13:02:20.928517+00:00",
+  "brief_date": "2026-12-14",
   "macro_read": null,
   "headlines": [
     {
-      "id": "mm-2026-12-11-1",
-      "title": "Nvidia's $952 Billion Rally Fades as Markets Turn",
-      "source": "bloomberg.com",
-      "url": "https://www.bloomberg.com/news/newsletters/2026-12-11/nvidia-s-952-billion-rally-fades-as-markets-turn",
-      "published_at": "2026-12-11T12:00:00Z",
-      "summary": "Nearly a trillion dollars in market cap gone since Jensen Huang's return — that's not a dip, that's a crater. NVDA is the linchpin of the entire AI trade, so when it cracks, it drags semis, cloud names, and the broader tape down with it. The 10-Q filing cleared one overhang but the China chip scandal, Capitol Hill heat, and AI financing stress are still live wires.",
-      "tickers": [
-        "NVDA"
-      ],
-      "sentiment": null
-    },
-    {
-      "id": "mm-2026-12-11-2",
-      "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
+      "id": "mm-2026-12-14-1",
+      "title": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
       "source": "news.google.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
-      "published_at": "2026-12-11T12:00:00Z",
-      "summary": "A 5% single-session drop in crude is the kind of move that reshuffles the whole energy sector in one afternoon — energy stocks, refiners, tanker names, all getting repriced fast. The geopolitical catalyst here is real: a House vote to end the Iran war plus Netanyahu losing power simultaneously is a genuine de-escalation signal that the tape is taking seriously. Watch USO, XLE, and the broader inflation picture since cheaper oil gives the Fed a little breathing room.",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5",
+      "published_at": "2026-12-14T12:00:00Z",
+      "summary": "Listen up — Iran mining the Strait of Hormuz is the kind of headline that moves crude 5% before breakfast. About 20% of global oil supply transits that chokepoint, so any credible threat to tanker traffic hits energy stocks, airlines, and the long bond simultaneously. Even with the US disputing the claim, the uncertainty alone is a bid under oil and a weight on risk assets.",
       "tickers": [
         "USO"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-11-3",
-      "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+      "id": "mm-2026-12-14-2",
+      "title": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
       "source": "marketwatch.com",
-      "url": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
-      "published_at": "2026-12-11T12:00:00Z",
-      "summary": "The Fed's hawkish 2027 dot plot is now colliding with a stressed AI financing ecosystem — Nscale pausing construction, CoreWeave cracking, $107 billion in private credit coming due next year — and the credit market is starting to whisper what equity bulls don't want to hear. When the long bond rallies for safety while only 29 S&P 500 stocks go green on a Thursday, that's not noise, that's a message. This is the macro story tying the whole selloff together.",
+      "url": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories",
+      "published_at": "2026-12-14T12:00:00Z",
+      "summary": "A $7.7 trillion options expiration is the kind of mechanical event that can whipsaw the tape regardless of fundamentals — and when big funds are already pulling back their exposure heading into it, you've got a setup for outsized volatility. This hits the broad market, particularly mega-cap tech names that dominate the index options complex. The timing, right as the AI trade is under pressure and the Fed is hawkish, makes this a genuine near-term risk.",
       "tickers": [
         "SPY"
+      ],
+      "sentiment": null
+    },
+    {
+      "id": "mm-2026-12-14-3",
+      "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
+      "published_at": "2026-12-14T12:00:00Z",
+      "summary": "Nvidia is the linchpin of the entire AI infrastructure trade, and the idea that a guidance cut might actually be the medicine the sector needs tells you how bad sentiment has gotten. This story ripples across the whole semiconductor complex — AMD, Broadcom, Micron — and feeds directly into the broader tech selloff narrative. With Lutnick heading to Congress on export controls and Micron earnings on deck, the chip sector is the most crowded and most vulnerable corner of this market right now.",
+      "tickers": [
+        "NVDA"
       ],
       "sentiment": null
     }
@@ -44,26 +44,26 @@
   "top_movers": [
     {
       "rank": 1,
-      "ticker": "NVDA",
-      "category": "single_name",
-      "title": "Nvidia's $952 Billion Rally Fades as Markets Turn",
-      "justification": "Nearly a trillion dollars in market cap gone since Jensen Huang's return — that's not a dip, that's a crater. NVDA is the linchpin of the entire AI trade, so when it cracks, it drags semis, cloud names, and the broader tape down with it. The 10-Q filing cleared one overhang but the China chip scandal, Capitol Hill heat, and AI financing stress are still live wires.",
+      "ticker": "USO",
+      "category": "geopolitical",
+      "title": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
+      "justification": "Listen up — Iran mining the Strait of Hormuz is the kind of headline that moves crude 5% before breakfast. About 20% of global oil supply transits that chokepoint, so any credible threat to tanker traffic hits energy stocks, airlines, and the long bond simultaneously. Even with the US disputing the claim, the uncertainty alone is a bid under oil and a weight on risk assets.",
       "verdict": null
     },
     {
       "rank": 2,
-      "ticker": "USO",
-      "category": "geopolitical",
-      "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster - Reuters",
-      "justification": "A 5% single-session drop in crude is the kind of move that reshuffles the whole energy sector in one afternoon — energy stocks, refiners, tanker names, all getting repriced fast. The geopolitical catalyst here is real: a House vote to end the Iran war plus Netanyahu losing power simultaneously is a genuine de-escalation signal that the tape is taking seriously. Watch USO, XLE, and the broader inflation picture since cheaper oil gives the Fed a little breathing room.",
+      "ticker": "SPY",
+      "category": "macro",
+      "title": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
+      "justification": "A $7.7 trillion options expiration is the kind of mechanical event that can whipsaw the tape regardless of fundamentals — and when big funds are already pulling back their exposure heading into it, you've got a setup for outsized volatility. This hits the broad market, particularly mega-cap tech names that dominate the index options complex. The timing, right as the AI trade is under pressure and the Fed is hawkish, makes this a genuine near-term risk.",
       "verdict": null
     },
     {
       "rank": 3,
-      "ticker": "SPY",
-      "category": "macro",
-      "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
-      "justification": "The Fed's hawkish 2027 dot plot is now colliding with a stressed AI financing ecosystem — Nscale pausing construction, CoreWeave cracking, $107 billion in private credit coming due next year — and the credit market is starting to whisper what equity bulls don't want to hear. When the long bond rallies for safety while only 29 S&P 500 stocks go green on a Thursday, that's not noise, that's a message. This is the macro story tying the whole selloff together.",
+      "ticker": "NVDA",
+      "category": "single_name",
+      "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
+      "justification": "Nvidia is the linchpin of the entire AI infrastructure trade, and the idea that a guidance cut might actually be the medicine the sector needs tells you how bad sentiment has gotten. This story ripples across the whole semiconductor complex — AMD, Broadcom, Micron — and feeds directly into the broader tech selloff narrative. With Lutnick heading to Congress on export controls and Micron earnings on deck, the chip sector is the most crowded and most vulnerable corner of this market right now.",
       "verdict": null
     }
   ]
