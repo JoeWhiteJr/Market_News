@@ -1,42 +1,42 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-14T13:02:20.928517+00:00",
-  "brief_date": "2026-12-14",
+  "generated_at": "2026-12-15T13:01:30.808098+00:00",
+  "brief_date": "2026-12-15",
   "macro_read": null,
   "headlines": [
     {
-      "id": "mm-2026-12-14-1",
-      "title": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
-      "source": "news.google.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLVVUTDR5ckRsMlczQTJzTlY4RGItVEo5Zm5CeUdfUVViN2hzU2xjbEgxbUN6U2RmbDlUMW5FS0ZrQ2VLZ1lWTFVDeTRhUlNteF9tQmdzZ1hKZTc4b1FNM1JtQTRlTkVUUkVxaDRpTWQwV2pFdTBES3YzbGFiSS1GZ2ZfV01pOWJOMHpMZnpDYkZ1M1U1ejZ1a0VRN2EyTWdKSVFINngzc0pNdw?oc=5",
-      "published_at": "2026-12-14T12:00:00Z",
-      "summary": "Listen up — Iran mining the Strait of Hormuz is the kind of headline that moves crude 5% before breakfast. About 20% of global oil supply transits that chokepoint, so any credible threat to tanker traffic hits energy stocks, airlines, and the long bond simultaneously. Even with the US disputing the claim, the uncertainty alone is a bid under oil and a weight on risk assets.",
+      "id": "mm-2026-12-15-1",
+      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "published_at": "2026-12-15T12:00:00Z",
+      "summary": "This is the tape-mover of the morning — Oracle's cloud revenue up 80% is exactly the kind of print that either validates or torches the whole AI infrastructure trade. Futures are already catching a bid off this, and it ripples straight into Nvidia, Microsoft, Amazon, and every data center play on the board. When the Street's been sweating AI bubble fears all week, a blowout number like this is the antidote — at least for a session.",
       "tickers": [
-        "USO"
+        "ORCL"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-14-2",
-      "title": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
-      "source": "marketwatch.com",
-      "url": "https://www.marketwatch.com/story/big-funds-are-backing-away-from-u-s-stocks-just-ahead-of-a-record-7-7-trillion-options-event-6f52904e?mod=mw_rss_topstories",
-      "published_at": "2026-12-14T12:00:00Z",
-      "summary": "A $7.7 trillion options expiration is the kind of mechanical event that can whipsaw the tape regardless of fundamentals — and when big funds are already pulling back their exposure heading into it, you've got a setup for outsized volatility. This hits the broad market, particularly mega-cap tech names that dominate the index options complex. The timing, right as the AI trade is under pressure and the Fed is hawkish, makes this a genuine near-term risk.",
+      "id": "mm-2026-12-15-2",
+      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
+      "published_at": "2026-12-15T12:00:00Z",
+      "summary": "A Fed official going on CNBC and calling for more rate hikes is the kind of thing that rattles the long bond and sends the rate-sensitive names — tech, housing, utilities — into a cold sweat. This isn't a dovish pivot story; it's a hawkish gut-punch that explains why Bitcoin's already below $44K and gold is getting clipped. The market had been pricing in a pause; Musalem just reminded everyone that ain't a done deal.",
       "tickers": [
         "SPY"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-14-3",
-      "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/14/an-nvidia-guidance-cut-could-help-chip-stocks-find-a-floor-klay-group.html",
-      "published_at": "2026-12-14T12:00:00Z",
-      "summary": "Nvidia is the linchpin of the entire AI infrastructure trade, and the idea that a guidance cut might actually be the medicine the sector needs tells you how bad sentiment has gotten. This story ripples across the whole semiconductor complex — AMD, Broadcom, Micron — and feeds directly into the broader tech selloff narrative. With Lutnick heading to Congress on export controls and Micron earnings on deck, the chip sector is the most crowded and most vulnerable corner of this market right now.",
+      "id": "mm-2026-12-15-3",
+      "title": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines",
+      "source": "news.google.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjhLSDZOenMxQllQbDR0NEQ5ejlrMExBakYybEpkOTJieF9TMFNoQklkcXFEcS10SmphaVI5UkJzd29VMmhMcWxsMTJINFFvY3dobVFtazdRMzhjamR5b0tuUGV4d21vS2NJWkdabWUtdGItcEN1eHNqOTJqeHYwRUtiQk5KclM3MjBsR0p3clBmSmVXZk5QV3U1dklqcG9CSmJfQ09Md21RcDZxUzkxRg?oc=5",
+      "published_at": "2026-12-15T12:00:00Z",
+      "summary": "Five tankers on fire in the Strait of Hormuz is the kind of headline that wakes up every energy trader on the planet — roughly 20% of global oil flows through that chokepoint. Even with tanker rates oddly subdued and oil near four-month lows, a mine-laying incident in the Hormuz is a potential shock to crude, shipping stocks, and defense names. Watch the oil tape closely; if this escalates, the energy sector gets a violent bid.",
       "tickers": [
-        "NVDA"
+        "USO"
       ],
       "sentiment": null
     }
@@ -44,26 +44,26 @@
   "top_movers": [
     {
       "rank": 1,
-      "ticker": "USO",
-      "category": "geopolitical",
-      "title": "Iran says mines hit five tankers in Strait of Hormuz, US denies any ships hit",
-      "justification": "Listen up — Iran mining the Strait of Hormuz is the kind of headline that moves crude 5% before breakfast. About 20% of global oil supply transits that chokepoint, so any credible threat to tanker traffic hits energy stocks, airlines, and the long bond simultaneously. Even with the US disputing the claim, the uncertainty alone is a bid under oil and a weight on risk assets.",
+      "ticker": "ORCL",
+      "category": "single_name",
+      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+      "justification": "This is the tape-mover of the morning — Oracle's cloud revenue up 80% is exactly the kind of print that either validates or torches the whole AI infrastructure trade. Futures are already catching a bid off this, and it ripples straight into Nvidia, Microsoft, Amazon, and every data center play on the board. When the Street's been sweating AI bubble fears all week, a blowout number like this is the antidote — at least for a session.",
       "verdict": null
     },
     {
       "rank": 2,
       "ticker": "SPY",
       "category": "macro",
-      "title": "Big funds are backing away from U.S. stocks just ahead of a record $7.7 trillion options event",
-      "justification": "A $7.7 trillion options expiration is the kind of mechanical event that can whipsaw the tape regardless of fundamentals — and when big funds are already pulling back their exposure heading into it, you've got a setup for outsized volatility. This hits the broad market, particularly mega-cap tech names that dominate the index options complex. The timing, right as the AI trade is under pressure and the Fed is hawkish, makes this a genuine near-term risk.",
+      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+      "justification": "A Fed official going on CNBC and calling for more rate hikes is the kind of thing that rattles the long bond and sends the rate-sensitive names — tech, housing, utilities — into a cold sweat. This isn't a dovish pivot story; it's a hawkish gut-punch that explains why Bitcoin's already below $44K and gold is getting clipped. The market had been pricing in a pause; Musalem just reminded everyone that ain't a done deal.",
       "verdict": null
     },
     {
       "rank": 3,
-      "ticker": "NVDA",
-      "category": "single_name",
-      "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
-      "justification": "Nvidia is the linchpin of the entire AI infrastructure trade, and the idea that a guidance cut might actually be the medicine the sector needs tells you how bad sentiment has gotten. This story ripples across the whole semiconductor complex — AMD, Broadcom, Micron — and feeds directly into the broader tech selloff narrative. With Lutnick heading to Congress on export controls and Micron earnings on deck, the chip sector is the most crowded and most vulnerable corner of this market right now.",
+      "ticker": "USO",
+      "category": "geopolitical",
+      "title": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines",
+      "justification": "Five tankers on fire in the Strait of Hormuz is the kind of headline that wakes up every energy trader on the planet — roughly 20% of global oil flows through that chokepoint. Even with tanker rates oddly subdued and oil near four-month lows, a mine-laying incident in the Hormuz is a potential shock to crude, shipping stocks, and defense names. Watch the oil tape closely; if this escalates, the energy sector gets a violent bid.",
       "verdict": null
     }
   ]
