@@ -1,42 +1,42 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-15T13:01:30.808098+00:00",
-  "brief_date": "2026-12-15",
+  "generated_at": "2026-12-16T13:02:04.390515+00:00",
+  "brief_date": "2026-12-16",
   "macro_read": null,
   "headlines": [
     {
-      "id": "mm-2026-12-15-1",
-      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-      "published_at": "2026-12-15T12:00:00Z",
-      "summary": "This is the tape-mover of the morning — Oracle's cloud revenue up 80% is exactly the kind of print that either validates or torches the whole AI infrastructure trade. Futures are already catching a bid off this, and it ripples straight into Nvidia, Microsoft, Amazon, and every data center play on the board. When the Street's been sweating AI bubble fears all week, a blowout number like this is the antidote — at least for a session.",
+      "id": "mm-2026-12-16-1",
+      "title": "Nvidia Plunges 50% From High, China Says Trump Vowed to 'Cooperate' on Chips",
+      "source": "bloomberg.com",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-16/the-opening-trade-12-16-2026-video",
+      "published_at": "2026-12-16T12:00:00Z",
+      "summary": "Well now, friends, when the most valuable semiconductor company in the world tumbles fifty percent from its high while its CEO is simultaneously being discussed between the American and Chinese presidents, that is what the old-timers used to call a barn fire — it spreads to everything nearby. NVDA's collapse drags the entire AI infrastructure trade with it: data center REITs, memory chipmakers like Micron, hyperscalers, and the broader Nasdaq all feel the heat, and the Trump-Xi chip cooperation angle adds a geopolitical seasoning that makes this stew genuinely unpredictable for a spell. The circular-revenue story flagged by MarketWatch — 97% of chip revenue tied to related-party deals — only deepens the scrutiny, and when Wall Street starts asking uncomfortable questions about the foundation, the whole edifice tends to wobble before it steadies.",
       "tickers": [
-        "ORCL"
+        "NVDA"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-15-2",
-      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html",
-      "published_at": "2026-12-15T12:00:00Z",
-      "summary": "A Fed official going on CNBC and calling for more rate hikes is the kind of thing that rattles the long bond and sends the rate-sensitive names — tech, housing, utilities — into a cold sweat. This isn't a dovish pivot story; it's a hawkish gut-punch that explains why Bitcoin's already below $44K and gold is getting clipped. The market had been pricing in a pause; Musalem just reminded everyone that ain't a done deal.",
-      "tickers": [
-        "SPY"
-      ],
-      "sentiment": null
-    },
-    {
-      "id": "mm-2026-12-15-3",
-      "title": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines",
+      "id": "mm-2026-12-16-2",
+      "title": "LNG tanker hit in Strait of Hormuz, Iran says two tankers struck naval mines",
       "source": "news.google.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQjhLSDZOenMxQllQbDR0NEQ5ejlrMExBakYybEpkOTJieF9TMFNoQklkcXFEcS10SmphaVI5UkJzd29VMmhMcWxsMTJINFFvY3dobVFtazdRMzhjamR5b0tuUGV4d21vS2NJWkdabWUtdGItcEN1eHNqOTJqeHYwRUtiQk5KclM3MjBsR0p3clBmSmVXZk5QV3U1dklqcG9CSmJfQ09Md21RcDZxUzkxRg?oc=5",
-      "published_at": "2026-12-15T12:00:00Z",
-      "summary": "Five tankers on fire in the Strait of Hormuz is the kind of headline that wakes up every energy trader on the planet — roughly 20% of global oil flows through that chokepoint. Even with tanker rates oddly subdued and oil near four-month lows, a mine-laying incident in the Hormuz is a potential shock to crude, shipping stocks, and defense names. Watch the oil tape closely; if this escalates, the energy sector gets a violent bid.",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxORWl1N0M2VkUxQVdnNVY0cWt2bjZXUjRXTDhwM25FTmRaaWVWQmVaTHNTdWpzQjdMM0ZnRTdfYVg4SlgtZ3ZmdHMxRVltQm03dGlNdEtqLVRwdF83V0hpbklXZ2NGYnU0NGtWdDhUcmFPMVNSOFhuTkozbWtPR3Noc1k4c2hlclZxWkVsZFBYX1h5WmRrdTdnejB5RlN0QkNCVUl6ZFpKdFcxbm1KX1FvUjY0WFljcFU4ZVYxcEJqcXI",
+      "published_at": "2026-12-16T12:00:00Z",
+      "summary": "Now here is a story that would make even a patient farmer put down his coffee — naval mines in the Strait of Hormuz is about as close to a choke-point emergency as the energy markets ever see, given that roughly a fifth of the world's seaborne oil and a good chunk of its LNG passes through that narrow channel every single day. Energy stocks, LNG shippers, tanker companies, and defense names all perk up when the Strait gets frisky, while airlines and petrochemical consumers head the other direction; Japan's record yen-denominated oil import price in the same news cycle tells you the downstream pain is already arriving. I'd note our geopolitical hit rate has been a respectable 38%, which is better than a coin flip, and a mine in the world's most important waterway is about as unambiguous a catalyst as this old analyst is likely to see.",
       "tickers": [
         "USO"
+      ],
+      "sentiment": null
+    },
+    {
+      "id": "mm-2026-12-16-3",
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
+      "published_at": "2026-12-16T12:00:00Z",
+      "summary": "A sitting New York Fed president — the fellow who sits at the right hand of monetary policy, so to speak — publicly flagging additional rate hikes is the kind of utterance that tends to rearrange furniture across every asset class simultaneously, from bonds to growth stocks to real estate, and Goldman Sachs apparently found it significant enough to revise their own rate path thinking. Paired with the PPI data showing an underlying trend that is firmer than the headline, and bond traders already scrambling to bet on a year-end rally in Treasuries, this creates a genuine tug-of-war that will keep the tape nervous; I'll be honest that our macro hit rate of 18% counsels some humility here, but a Fed official explicitly saying 'more hikes' in a week when the S&P 500 is already at its lowest close since April is the sort of thing that earns a spot on this list whether we like it or not.",
+      "tickers": [
+        "SPY"
       ],
       "sentiment": null
     }
@@ -44,26 +44,26 @@
   "top_movers": [
     {
       "rank": 1,
-      "ticker": "ORCL",
+      "ticker": "NVDA",
       "category": "single_name",
-      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-      "justification": "This is the tape-mover of the morning — Oracle's cloud revenue up 80% is exactly the kind of print that either validates or torches the whole AI infrastructure trade. Futures are already catching a bid off this, and it ripples straight into Nvidia, Microsoft, Amazon, and every data center play on the board. When the Street's been sweating AI bubble fears all week, a blowout number like this is the antidote — at least for a session.",
+      "title": "Nvidia Plunges 50% From High, China Says Trump Vowed to 'Cooperate' on Chips",
+      "justification": "Well now, friends, when the most valuable semiconductor company in the world tumbles fifty percent from its high while its CEO is simultaneously being discussed between the American and Chinese presidents, that is what the old-timers used to call a barn fire — it spreads to everything nearby. NVDA's collapse drags the entire AI infrastructure trade with it: data center REITs, memory chipmakers like Micron, hyperscalers, and the broader Nasdaq all feel the heat, and the Trump-Xi chip cooperation angle adds a geopolitical seasoning that makes this stew genuinely unpredictable for a spell. The circular-revenue story flagged by MarketWatch — 97% of chip revenue tied to related-party deals — only deepens the scrutiny, and when Wall Street starts asking uncomfortable questions about the foundation, the whole edifice tends to wobble before it steadies.",
       "verdict": null
     },
     {
       "rank": 2,
-      "ticker": "SPY",
-      "category": "macro",
-      "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-      "justification": "A Fed official going on CNBC and calling for more rate hikes is the kind of thing that rattles the long bond and sends the rate-sensitive names — tech, housing, utilities — into a cold sweat. This isn't a dovish pivot story; it's a hawkish gut-punch that explains why Bitcoin's already below $44K and gold is getting clipped. The market had been pricing in a pause; Musalem just reminded everyone that ain't a done deal.",
+      "ticker": "USO",
+      "category": "geopolitical",
+      "title": "LNG tanker hit in Strait of Hormuz, Iran says two tankers struck naval mines",
+      "justification": "Now here is a story that would make even a patient farmer put down his coffee — naval mines in the Strait of Hormuz is about as close to a choke-point emergency as the energy markets ever see, given that roughly a fifth of the world's seaborne oil and a good chunk of its LNG passes through that narrow channel every single day. Energy stocks, LNG shippers, tanker companies, and defense names all perk up when the Strait gets frisky, while airlines and petrochemical consumers head the other direction; Japan's record yen-denominated oil import price in the same news cycle tells you the downstream pain is already arriving. I'd note our geopolitical hit rate has been a respectable 38%, which is better than a coin flip, and a mine in the world's most important waterway is about as unambiguous a catalyst as this old analyst is likely to see.",
       "verdict": null
     },
     {
       "rank": 3,
-      "ticker": "USO",
-      "category": "geopolitical",
-      "title": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines",
-      "justification": "Five tankers on fire in the Strait of Hormuz is the kind of headline that wakes up every energy trader on the planet — roughly 20% of global oil flows through that chokepoint. Even with tanker rates oddly subdued and oil near four-month lows, a mine-laying incident in the Hormuz is a potential shock to crude, shipping stocks, and defense names. Watch the oil tape closely; if this escalates, the energy sector gets a violent bid.",
+      "ticker": "SPY",
+      "category": "macro",
+      "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+      "justification": "A sitting New York Fed president — the fellow who sits at the right hand of monetary policy, so to speak — publicly flagging additional rate hikes is the kind of utterance that tends to rearrange furniture across every asset class simultaneously, from bonds to growth stocks to real estate, and Goldman Sachs apparently found it significant enough to revise their own rate path thinking. Paired with the PPI data showing an underlying trend that is firmer than the headline, and bond traders already scrambling to bet on a year-end rally in Treasuries, this creates a genuine tug-of-war that will keep the tape nervous; I'll be honest that our macro hit rate of 18% counsels some humility here, but a Fed official explicitly saying 'more hikes' in a week when the S&P 500 is already at its lowest close since April is the sort of thing that earns a spot on this list whether we like it or not.",
       "verdict": null
     }
   ]
