@@ -1,42 +1,42 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-17T13:01:46.565390+00:00",
-  "brief_date": "2026-12-17",
+  "generated_at": "2026-12-18T13:01:57.748961+00:00",
+  "brief_date": "2026-12-18",
   "macro_read": null,
   "headlines": [
     {
-      "id": "mm-2026-12-17-1",
-      "title": "Bank of England holds interest rates at 4%, against expectations",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
-      "published_at": "2026-12-17T12:00:00Z",
-      "summary": "The BOE just threw a curveball — a surprise 5-4 hold when the whole Street was leaning into a hike. That kind of split decision moves the long bond, sterling, and European bank stocks all at once. With the ECB decision still in the queue and the Fed already hiking, this reshuffles the global rate narrative heading into year-end.",
-      "tickers": [
-        "SPY"
-      ],
-      "sentiment": null
-    },
-    {
-      "id": "mm-2026-12-17-2",
-      "title": "Iran Widens Tanker Attacks But Oil Flows Are Holding Strong",
-      "source": "bloomberg.com",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong",
-      "published_at": "2026-12-17T12:00:00Z",
-      "summary": "Iran's biggest merchant shipping attack yet, with tankers on fire near Hormuz and drones hitting vessels near Basra — oil already settled 3% higher on the day. This is a direct bid under crude prices and a tax on every sector that moves goods by sea. Energy names get a lift; airlines, shippers, and consumer staples feel the squeeze.",
+      "id": "mm-2026-12-18-1",
+      "title": "Iran hits at least eight oil tankers in a day, sources say - Reuters",
+      "source": "news.google.com",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5",
+      "published_at": "2026-12-18T12:00:00Z",
+      "summary": "Eight tankers hit in a single day in the Persian Gulf and Strait of Hormuz — that's not a skirmish, that's a blockade in slow motion. Brent is already knocking on $90 and energy names are getting a bid while the broader tape has to price in a genuine supply shock. Airlines, refiners, and shipping names all move on this; it's the kind of headline that clears the room.",
       "tickers": [
         "USO"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-17-3",
-      "title": "Moderna's stock soars as cancer vaccine developed with Merck shows 'encouraging' results in bladder cancer",
-      "source": "marketwatch.com",
-      "url": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-      "published_at": "2026-12-17T12:00:00Z",
-      "summary": "Moderna up 25% on Phase 2 bladder cancer data for its mRNA cancer vaccine with Merck — that's the kind of print that moves the whole biotech tape, not just one name. Merck gets a halo effect on its Keytruda franchise, and the broader oncology space gets a fresh look from money that's been sitting on the sidelines. Single-name catalyst with sector-wide ripple.",
+      "id": "mm-2026-12-18-2",
+      "title": "Micron beats on earnings as revenue more than quadruples",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "published_at": "2026-12-18T12:00:00Z",
+      "summary": "Micron's revenue nearly quadrupling is the kind of number that makes the whole AI infrastructure trade look real — but the stock dropped 6% after hours because the guidance beat was razor-thin and the memory boom may be peaking. This is a bellwether for the entire semiconductor complex: NVDA, AMD, and the data-center build-out crowd all take their cues from what Micron says about demand. When the beat isn't big enough, the tape punishes you.",
       "tickers": [
-        "MRNA"
+        "MU"
+      ],
+      "sentiment": null
+    },
+    {
+      "id": "mm-2026-12-18-3",
+      "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+      "published_at": "2026-12-18T12:00:00Z",
+      "summary": "A fresh FDA approval combining GLP-1 with an amylin-pathway compound is a genuine pipeline milestone for Novo Nordisk — this isn't a label tweak, it's a new weapon in the obesity war. Novo gets a lift, Eli Lilly feels the competitive heat, and the whole GLP-1 ecosystem from device makers to food companies has to reprice. First-mover advantage in next-gen obesity drugs is worth real money on the tape.",
+      "tickers": [
+        "NVO"
       ],
       "sentiment": null
     }
@@ -44,26 +44,26 @@
   "top_movers": [
     {
       "rank": 1,
-      "ticker": "SPY",
-      "category": "macro",
-      "title": "Bank of England holds interest rates at 4%, against expectations",
-      "justification": "The BOE just threw a curveball — a surprise 5-4 hold when the whole Street was leaning into a hike. That kind of split decision moves the long bond, sterling, and European bank stocks all at once. With the ECB decision still in the queue and the Fed already hiking, this reshuffles the global rate narrative heading into year-end.",
+      "ticker": "USO",
+      "category": "geopolitical",
+      "title": "Iran hits at least eight oil tankers in a day, sources say - Reuters",
+      "justification": "Eight tankers hit in a single day in the Persian Gulf and Strait of Hormuz — that's not a skirmish, that's a blockade in slow motion. Brent is already knocking on $90 and energy names are getting a bid while the broader tape has to price in a genuine supply shock. Airlines, refiners, and shipping names all move on this; it's the kind of headline that clears the room.",
       "verdict": null
     },
     {
       "rank": 2,
-      "ticker": "USO",
-      "category": "commodity",
-      "title": "Iran Widens Tanker Attacks But Oil Flows Are Holding Strong",
-      "justification": "Iran's biggest merchant shipping attack yet, with tankers on fire near Hormuz and drones hitting vessels near Basra — oil already settled 3% higher on the day. This is a direct bid under crude prices and a tax on every sector that moves goods by sea. Energy names get a lift; airlines, shippers, and consumer staples feel the squeeze.",
+      "ticker": "MU",
+      "category": "single_name",
+      "title": "Micron beats on earnings as revenue more than quadruples",
+      "justification": "Micron's revenue nearly quadrupling is the kind of number that makes the whole AI infrastructure trade look real — but the stock dropped 6% after hours because the guidance beat was razor-thin and the memory boom may be peaking. This is a bellwether for the entire semiconductor complex: NVDA, AMD, and the data-center build-out crowd all take their cues from what Micron says about demand. When the beat isn't big enough, the tape punishes you.",
       "verdict": null
     },
     {
       "rank": 3,
-      "ticker": "MRNA",
+      "ticker": "NVO",
       "category": "single_name",
-      "title": "Moderna's stock soars as cancer vaccine developed with Merck shows 'encouraging' results in bladder cancer",
-      "justification": "Moderna up 25% on Phase 2 bladder cancer data for its mRNA cancer vaccine with Merck — that's the kind of print that moves the whole biotech tape, not just one name. Merck gets a halo effect on its Keytruda franchise, and the broader oncology space gets a fresh look from money that's been sitting on the sidelines. Single-name catalyst with sector-wide ripple.",
+      "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+      "justification": "A fresh FDA approval combining GLP-1 with an amylin-pathway compound is a genuine pipeline milestone for Novo Nordisk — this isn't a label tweak, it's a new weapon in the obesity war. Novo gets a lift, Eli Lilly feels the competitive heat, and the whole GLP-1 ecosystem from device makers to food companies has to reprice. First-mover advantage in next-gen obesity drugs is worth real money on the tape.",
       "verdict": null
     }
   ]
