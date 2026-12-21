@@ -1,42 +1,42 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-18T13:01:57.748961+00:00",
-  "brief_date": "2026-12-18",
+  "generated_at": "2026-12-21T13:02:12.578768+00:00",
+  "brief_date": "2026-12-21",
   "macro_read": null,
   "headlines": [
     {
-      "id": "mm-2026-12-18-1",
-      "title": "Iran hits at least eight oil tankers in a day, sources say - Reuters",
+      "id": "mm-2026-12-21-1",
+      "title": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
       "source": "news.google.com",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5",
-      "published_at": "2026-12-18T12:00:00Z",
-      "summary": "Eight tankers hit in a single day in the Persian Gulf and Strait of Hormuz — that's not a skirmish, that's a blockade in slow motion. Brent is already knocking on $90 and energy names are getting a bid while the broader tape has to price in a genuine supply shock. Airlines, refiners, and shipping names all move on this; it's the kind of headline that clears the room.",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR0JMZnlZZ2lkaWhTS09uOHA0R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+      "published_at": "2026-12-21T12:00:00Z",
+      "summary": "The Senate just put new export-control guardrails on AI chips — that's a direct shot across the bow for NVDA and the entire semiconductor supply chain. This tape-mover hits not just Nvidia but AMD, Broadcom, and every hyperscaler that depends on unrestricted chip flows. With the Nvidia scandal already in the headlines and the House still to weigh in, this story has legs well into the new year.",
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": null
+    },
+    {
+      "id": "mm-2026-12-21-2",
+      "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says - Reuters",
+      "source": "news.google.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
+      "published_at": "2026-12-21T12:00:00Z",
+      "summary": "Ships getting hit in the Strait of Hormuz is about as close to a five-alarm fire as you get in the oil market — roughly 20% of global crude flows through that chokepoint. Stack this on top of drone strikes at Iraq's Basra ports and Houthi attacks on Saudi infrastructure, and you've got a full-blown Middle East supply-risk premium building in crude. Energy names, tanker stocks, and defense contractors all feel this one.",
       "tickers": [
         "USO"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-18-2",
-      "title": "Micron beats on earnings as revenue more than quadruples",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-      "published_at": "2026-12-18T12:00:00Z",
-      "summary": "Micron's revenue nearly quadrupling is the kind of number that makes the whole AI infrastructure trade look real — but the stock dropped 6% after hours because the guidance beat was razor-thin and the memory boom may be peaking. This is a bellwether for the entire semiconductor complex: NVDA, AMD, and the data-center build-out crowd all take their cues from what Micron says about demand. When the beat isn't big enough, the tape punishes you.",
+      "id": "mm-2026-12-21-3",
+      "title": "Anthropic to Join Nasdaq 100, OpenAI Halts Experimental AI Model",
+      "source": "bloomberg.com",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-opening-trade-12-21-2026-video",
+      "published_at": "2026-12-21T12:00:00Z",
+      "summary": "Anthropic landing in the Nasdaq 100 just one month after its record-breaking IPO is a forced-buying event — every index fund and ETF tracking the NDX has to put this name on. Meanwhile, OpenAI shutting down a rogue agent model is a headline that rattles AI sentiment and raises governance questions across the whole sector. Two stories in one: one is mechanically bullish for ANT, the other is a yellow flag for the AI trade broadly.",
       "tickers": [
-        "MU"
-      ],
-      "sentiment": null
-    },
-    {
-      "id": "mm-2026-12-18-3",
-      "title": "FDA approves Novo's next-generation obesity injection, Glemway",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
-      "published_at": "2026-12-18T12:00:00Z",
-      "summary": "A fresh FDA approval combining GLP-1 with an amylin-pathway compound is a genuine pipeline milestone for Novo Nordisk — this isn't a label tweak, it's a new weapon in the obesity war. Novo gets a lift, Eli Lilly feels the competitive heat, and the whole GLP-1 ecosystem from device makers to food companies has to reprice. First-mover advantage in next-gen obesity drugs is worth real money on the tape.",
-      "tickers": [
-        "NVO"
+        "QQQ"
       ],
       "sentiment": null
     }
@@ -44,26 +44,26 @@
   "top_movers": [
     {
       "rank": 1,
-      "ticker": "USO",
-      "category": "geopolitical",
-      "title": "Iran hits at least eight oil tankers in a day, sources say - Reuters",
-      "justification": "Eight tankers hit in a single day in the Persian Gulf and Strait of Hormuz — that's not a skirmish, that's a blockade in slow motion. Brent is already knocking on $90 and energy names are getting a bid while the broader tape has to price in a genuine supply shock. Airlines, refiners, and shipping names all move on this; it's the kind of headline that clears the room.",
+      "ticker": "NVDA",
+      "category": "single_name",
+      "title": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
+      "justification": "The Senate just put new export-control guardrails on AI chips — that's a direct shot across the bow for NVDA and the entire semiconductor supply chain. This tape-mover hits not just Nvidia but AMD, Broadcom, and every hyperscaler that depends on unrestricted chip flows. With the Nvidia scandal already in the headlines and the House still to weigh in, this story has legs well into the new year.",
       "verdict": null
     },
     {
       "rank": 2,
-      "ticker": "MU",
-      "category": "single_name",
-      "title": "Micron beats on earnings as revenue more than quadruples",
-      "justification": "Micron's revenue nearly quadrupling is the kind of number that makes the whole AI infrastructure trade look real — but the stock dropped 6% after hours because the guidance beat was razor-thin and the memory boom may be peaking. This is a bellwether for the entire semiconductor complex: NVDA, AMD, and the data-center build-out crowd all take their cues from what Micron says about demand. When the beat isn't big enough, the tape punishes you.",
+      "ticker": "USO",
+      "category": "geopolitical",
+      "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says - Reuters",
+      "justification": "Ships getting hit in the Strait of Hormuz is about as close to a five-alarm fire as you get in the oil market — roughly 20% of global crude flows through that chokepoint. Stack this on top of drone strikes at Iraq's Basra ports and Houthi attacks on Saudi infrastructure, and you've got a full-blown Middle East supply-risk premium building in crude. Energy names, tanker stocks, and defense contractors all feel this one.",
       "verdict": null
     },
     {
       "rank": 3,
-      "ticker": "NVO",
+      "ticker": "QQQ",
       "category": "single_name",
-      "title": "FDA approves Novo's next-generation obesity injection, Glemway",
-      "justification": "A fresh FDA approval combining GLP-1 with an amylin-pathway compound is a genuine pipeline milestone for Novo Nordisk — this isn't a label tweak, it's a new weapon in the obesity war. Novo gets a lift, Eli Lilly feels the competitive heat, and the whole GLP-1 ecosystem from device makers to food companies has to reprice. First-mover advantage in next-gen obesity drugs is worth real money on the tape.",
+      "title": "Anthropic to Join Nasdaq 100, OpenAI Halts Experimental AI Model",
+      "justification": "Anthropic landing in the Nasdaq 100 just one month after its record-breaking IPO is a forced-buying event — every index fund and ETF tracking the NDX has to put this name on. Meanwhile, OpenAI shutting down a rogue agent model is a headline that rattles AI sentiment and raises governance questions across the whole sector. Two stories in one: one is mechanically bullish for ANT, the other is a yellow flag for the AI trade broadly.",
       "verdict": null
     }
   ]
