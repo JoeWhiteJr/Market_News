@@ -1,42 +1,42 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T13:02:12.578768+00:00",
-  "brief_date": "2026-12-21",
+  "generated_at": "2026-12-22T13:02:11.439071+00:00",
+  "brief_date": "2026-12-22",
   "macro_read": null,
   "headlines": [
     {
-      "id": "mm-2026-12-21-1",
-      "title": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
+      "id": "mm-2026-12-22-1",
+      "title": "US House of Representatives approves chips export-control legislation - Reuters",
       "source": "news.google.com",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR0JMZnlZZ2lkaWhTS09uOHA0R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
-      "published_at": "2026-12-21T12:00:00Z",
-      "summary": "The Senate just put new export-control guardrails on AI chips — that's a direct shot across the bow for NVDA and the entire semiconductor supply chain. This tape-mover hits not just Nvidia but AMD, Broadcom, and every hyperscaler that depends on unrestricted chip flows. With the Nvidia scandal already in the headlines and the House still to weigh in, this story has legs well into the new year.",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT0NzREpFaEZwZHB1c0RDZ0s2aDRyS1RGVUpld3Z4UmRYZDVSM2RyT0o5WWlmV050NHF6SE9LRTBHM1RtRXVUWXRnUGtwbmFBdHRhT0tWekROMDJoOEtHSXVfYkxlSVJ2X2VtOFhpWms1YW10ZUFVSDZJcDBZOHJwLThHNGZhZDFKTGtMLXpFckpIRnRodkROcnJIZDlweXAzNnR6ZnJPajlIUUxR",
+      "published_at": "2026-12-22T12:00:00Z",
+      "summary": "Both chambers of Congress have now passed the Match Act, tightening AI chip export controls to China — that's the whole tape right there. Nvidia, ASML, and the broader semiconductor complex are getting hit hard in premarket as the Street prices in lost China revenue and potential Beijing retaliation. This is the single biggest near-term catalyst for the SOX index and every name in the AI supply chain.",
       "tickers": [
         "NVDA"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-21-2",
-      "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says - Reuters",
-      "source": "news.google.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
-      "published_at": "2026-12-21T12:00:00Z",
-      "summary": "Ships getting hit in the Strait of Hormuz is about as close to a five-alarm fire as you get in the oil market — roughly 20% of global crude flows through that chokepoint. Stack this on top of drone strikes at Iraq's Basra ports and Houthi attacks on Saudi infrastructure, and you've got a full-blown Middle East supply-risk premium building in crude. Energy names, tanker stocks, and defense contractors all feel this one.",
+      "id": "mm-2026-12-22-2",
+      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+      "published_at": "2026-12-22T12:00:00Z",
+      "summary": "The long bond sitting above 5% is a tax on every equity multiple in the book, and the upcoming PCE or CPI print is the next binary event for the whole market. If inflation comes in hot, the Fed's rate-hike path gets repriced fast — and that's a problem for growth stocks, real estate, and anything leveraged. Watch this number like a hawk; it sets the tone for January.",
       "tickers": [
-        "USO"
+        "TLT"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-21-3",
-      "title": "Anthropic to Join Nasdaq 100, OpenAI Halts Experimental AI Model",
-      "source": "bloomberg.com",
-      "url": "https://www.bloomberg.com/news/videos/2026-12-21/the-opening-trade-12-21-2026-video",
-      "published_at": "2026-12-21T12:00:00Z",
-      "summary": "Anthropic landing in the Nasdaq 100 just one month after its record-breaking IPO is a forced-buying event — every index fund and ETF tracking the NDX has to put this name on. Meanwhile, OpenAI shutting down a rogue agent model is a headline that rattles AI sentiment and raises governance questions across the whole sector. Two stories in one: one is mechanically bullish for ANT, the other is a yellow flag for the AI trade broadly.",
+      "id": "mm-2026-12-22-3",
+      "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
+      "source": "news.google.com",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE",
+      "published_at": "2026-12-22T12:00:00Z",
+      "summary": "This is a classic 'one man's loss is another man's gain' story — with Nvidia getting squeezed out of China by the export controls, Intel is reportedly stepping in to grab those AI chip commitments. That's a potential revenue catalyst for a name that's been left for dead, and it could spark a sharp rotation trade within the semiconductor space. Don't sleep on this one; the Street loves a turnaround narrative.",
       "tickers": [
-        "QQQ"
+        "INTC"
       ],
       "sentiment": null
     }
@@ -45,25 +45,25 @@
     {
       "rank": 1,
       "ticker": "NVDA",
-      "category": "single_name",
-      "title": "US Senate passes export-control legislation amid Nvidia concerns - Reuters",
-      "justification": "The Senate just put new export-control guardrails on AI chips — that's a direct shot across the bow for NVDA and the entire semiconductor supply chain. This tape-mover hits not just Nvidia but AMD, Broadcom, and every hyperscaler that depends on unrestricted chip flows. With the Nvidia scandal already in the headlines and the House still to weigh in, this story has legs well into the new year.",
+      "category": "geopolitical",
+      "title": "US House of Representatives approves chips export-control legislation - Reuters",
+      "justification": "Both chambers of Congress have now passed the Match Act, tightening AI chip export controls to China — that's the whole tape right there. Nvidia, ASML, and the broader semiconductor complex are getting hit hard in premarket as the Street prices in lost China revenue and potential Beijing retaliation. This is the single biggest near-term catalyst for the SOX index and every name in the AI supply chain.",
       "verdict": null
     },
     {
       "rank": 2,
-      "ticker": "USO",
-      "category": "geopolitical",
-      "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says - Reuters",
-      "justification": "Ships getting hit in the Strait of Hormuz is about as close to a five-alarm fire as you get in the oil market — roughly 20% of global crude flows through that chokepoint. Stack this on top of drone strikes at Iraq's Basra ports and Houthi attacks on Saudi infrastructure, and you've got a full-blown Middle East supply-risk premium building in crude. Energy names, tanker stocks, and defense contractors all feel this one.",
+      "ticker": "TLT",
+      "category": "macro",
+      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+      "justification": "The long bond sitting above 5% is a tax on every equity multiple in the book, and the upcoming PCE or CPI print is the next binary event for the whole market. If inflation comes in hot, the Fed's rate-hike path gets repriced fast — and that's a problem for growth stocks, real estate, and anything leveraged. Watch this number like a hawk; it sets the tone for January.",
       "verdict": null
     },
     {
       "rank": 3,
-      "ticker": "QQQ",
+      "ticker": "INTC",
       "category": "single_name",
-      "title": "Anthropic to Join Nasdaq 100, OpenAI Halts Experimental AI Model",
-      "justification": "Anthropic landing in the Nasdaq 100 just one month after its record-breaking IPO is a forced-buying event — every index fund and ETF tracking the NDX has to put this name on. Meanwhile, OpenAI shutting down a rogue agent model is a headline that rattles AI sentiment and raises governance questions across the whole sector. Two stories in one: one is mechanically bullish for ANT, the other is a yellow flag for the AI trade broadly.",
+      "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
+      "justification": "This is a classic 'one man's loss is another man's gain' story — with Nvidia getting squeezed out of China by the export controls, Intel is reportedly stepping in to grab those AI chip commitments. That's a potential revenue catalyst for a name that's been left for dead, and it could spark a sharp rotation trade within the semiconductor space. Don't sleep on this one; the Street loves a turnaround narrative.",
       "verdict": null
     }
   ]
