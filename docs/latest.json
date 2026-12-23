@@ -1,40 +1,40 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-22T13:02:11.439071+00:00",
-  "brief_date": "2026-12-22",
+  "generated_at": "2026-12-23T13:02:51.254883+00:00",
+  "brief_date": "2026-12-23",
   "macro_read": null,
   "headlines": [
     {
-      "id": "mm-2026-12-22-1",
-      "title": "US House of Representatives approves chips export-control legislation - Reuters",
-      "source": "news.google.com",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT0NzREpFaEZwZHB1c0RDZ0s2aDRyS1RGVUpld3Z4UmRYZDVSM2RyT0o5WWlmV050NHF6SE9LRTBHM1RtRXVUWXRnUGtwbmFBdHRhT0tWekROMDJoOEtHSXVfYkxlSVJ2X2VtOFhpWms1YW10ZUFVSDZJcDBZOHJwLThHNGZhZDFKTGtMLXpFckpIRnRodkROcnJIZDlweXAzNnR6ZnJPajlIUUxR",
-      "published_at": "2026-12-22T12:00:00Z",
-      "summary": "Both chambers of Congress have now passed the Match Act, tightening AI chip export controls to China — that's the whole tape right there. Nvidia, ASML, and the broader semiconductor complex are getting hit hard in premarket as the Street prices in lost China revenue and potential Beijing retaliation. This is the single biggest near-term catalyst for the SOX index and every name in the AI supply chain.",
+      "id": "mm-2026-12-23-1",
+      "title": "China Said to Mull Rare Earth Curbs Over US Chip Bill | The Pulse 12/23/2026",
+      "source": "bloomberg.com",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-23/the-pulse-12-23-2026-video",
+      "published_at": "2026-12-23T12:00:00Z",
+      "summary": "So here is a thing that is happening: one, Congress passed sweeping AI chip export controls aimed at China; two, China is apparently considering banning rare earth exports in retaliation (which is, if you think about it for a second, the geopolitical equivalent of flipping the entire table); and three, Trump has declined to confirm he'll sign the bill, which means the market is now pricing in a range of outcomes that spans from 'fine' to 'genuinely catastrophic for the semiconductor supply chain.' This hits NVDA, AMAT, ASML, and basically every company that either makes chips or needs the minerals that go into making chips — which is, structurally, most of the things people own.",
       "tickers": [
         "NVDA"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-22-2",
-      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-      "published_at": "2026-12-22T12:00:00Z",
-      "summary": "The long bond sitting above 5% is a tax on every equity multiple in the book, and the upcoming PCE or CPI print is the next binary event for the whole market. If inflation comes in hot, the Fed's rate-hike path gets repriced fast — and that's a problem for growth stocks, real estate, and anything leveraged. Watch this number like a hawk; it sets the tone for January.",
+      "id": "mm-2026-12-23-2",
+      "title": "US Inflation Data Key for Fed Bets, Dollar",
+      "source": "bloomberg.com",
+      "url": "https://www.bloomberg.com/news/videos/2026-12-23/us-inflation-data-key-for-fed-bets-dollar-video",
+      "published_at": "2026-12-23T12:00:00Z",
+      "summary": "The PCE print — the Fed's preferred inflation gauge, the one they actually use when deciding whether to hike rates further into a world that is already somewhat on fire — drops today, and the 10-year yield is sitting above 5% while the dollar is near a 21-month high (which is a combination of facts that tends to make equity investors feel a particular kind of way). The Bloomberg wrap confirms the market is explicitly waiting on this number to calibrate whether the Fed hikes again in January, meaning the SPY, TLT, and the dollar all move on the same release simultaneously. Historically this category underperforms in our grading, so the score reflects that honestly — but 'last inflation print of the year, Fed hike on the table, yields already elevated' is about as textbook a macro catalyst as it gets.",
       "tickers": [
-        "TLT"
+        "SPY"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-22-3",
-      "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
+      "id": "mm-2026-12-23-3",
+      "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
       "source": "news.google.com",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE",
-      "published_at": "2026-12-22T12:00:00Z",
-      "summary": "This is a classic 'one man's loss is another man's gain' story — with Nvidia getting squeezed out of China by the export controls, Intel is reportedly stepping in to grab those AI chip commitments. That's a potential revenue catalyst for a name that's been left for dead, and it could spark a sharp rotation trade within the semiconductor space. Don't sleep on this one; the Street loves a turnaround narrative.",
+      "published_at": "2026-12-23T12:00:00Z",
+      "summary": "This is a Reuters exclusive with a structure that is, frankly, kind of funny if you sit with it: Nvidia gets export-controlled out of China (the world's second-largest economy, a detail worth noting), and Intel — Intel, a company that has spent the better part of three years being the cautionary tale at every semiconductor conference — apparently steps into the gap and wins major Chinese AI chip commitments. One, this is directly bullish for INTC at a moment when the stock has been deeply unloved; two, it is a secondary confirmation that the chip export controls are already reshaping competitive dynamics in real time rather than theoretically; three, it raises the genuinely interesting question of whether Intel's China exposure becomes an asset rather than a liability depending on what Trump does with the bill (which he has not yet signed, per the 'we'll see' quote that is doing a lot of work this morning).",
       "tickers": [
         "INTC"
       ],
@@ -46,24 +46,24 @@
       "rank": 1,
       "ticker": "NVDA",
       "category": "geopolitical",
-      "title": "US House of Representatives approves chips export-control legislation - Reuters",
-      "justification": "Both chambers of Congress have now passed the Match Act, tightening AI chip export controls to China — that's the whole tape right there. Nvidia, ASML, and the broader semiconductor complex are getting hit hard in premarket as the Street prices in lost China revenue and potential Beijing retaliation. This is the single biggest near-term catalyst for the SOX index and every name in the AI supply chain.",
+      "title": "China Said to Mull Rare Earth Curbs Over US Chip Bill | The Pulse 12/23/2026",
+      "justification": "So here is a thing that is happening: one, Congress passed sweeping AI chip export controls aimed at China; two, China is apparently considering banning rare earth exports in retaliation (which is, if you think about it for a second, the geopolitical equivalent of flipping the entire table); and three, Trump has declined to confirm he'll sign the bill, which means the market is now pricing in a range of outcomes that spans from 'fine' to 'genuinely catastrophic for the semiconductor supply chain.' This hits NVDA, AMAT, ASML, and basically every company that either makes chips or needs the minerals that go into making chips — which is, structurally, most of the things people own.",
       "verdict": null
     },
     {
       "rank": 2,
-      "ticker": "TLT",
+      "ticker": "SPY",
       "category": "macro",
-      "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-      "justification": "The long bond sitting above 5% is a tax on every equity multiple in the book, and the upcoming PCE or CPI print is the next binary event for the whole market. If inflation comes in hot, the Fed's rate-hike path gets repriced fast — and that's a problem for growth stocks, real estate, and anything leveraged. Watch this number like a hawk; it sets the tone for January.",
+      "title": "US Inflation Data Key for Fed Bets, Dollar",
+      "justification": "The PCE print — the Fed's preferred inflation gauge, the one they actually use when deciding whether to hike rates further into a world that is already somewhat on fire — drops today, and the 10-year yield is sitting above 5% while the dollar is near a 21-month high (which is a combination of facts that tends to make equity investors feel a particular kind of way). The Bloomberg wrap confirms the market is explicitly waiting on this number to calibrate whether the Fed hikes again in January, meaning the SPY, TLT, and the dollar all move on the same release simultaneously. Historically this category underperforms in our grading, so the score reflects that honestly — but 'last inflation print of the year, Fed hike on the table, yields already elevated' is about as textbook a macro catalyst as it gets.",
       "verdict": null
     },
     {
       "rank": 3,
       "ticker": "INTC",
       "category": "single_name",
-      "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters - Reuters",
-      "justification": "This is a classic 'one man's loss is another man's gain' story — with Nvidia getting squeezed out of China by the export controls, Intel is reportedly stepping in to grab those AI chip commitments. That's a potential revenue catalyst for a name that's been left for dead, and it could spark a sharp rotation trade within the semiconductor space. Don't sleep on this one; the Street loves a turnaround narrative.",
+      "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
+      "justification": "This is a Reuters exclusive with a structure that is, frankly, kind of funny if you sit with it: Nvidia gets export-controlled out of China (the world's second-largest economy, a detail worth noting), and Intel — Intel, a company that has spent the better part of three years being the cautionary tale at every semiconductor conference — apparently steps into the gap and wins major Chinese AI chip commitments. One, this is directly bullish for INTC at a moment when the stock has been deeply unloved; two, it is a secondary confirmation that the chip export controls are already reshaping competitive dynamics in real time rather than theoretically; three, it raises the genuinely interesting question of whether Intel's China exposure becomes an asset rather than a liability depending on what Trump does with the bill (which he has not yet signed, per the 'we'll see' quote that is doing a lot of work this morning).",
       "verdict": null
     }
   ]
