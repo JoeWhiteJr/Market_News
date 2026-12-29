@@ -1,42 +1,42 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-28T13:02:15.319508+00:00",
-  "brief_date": "2026-12-28",
+  "generated_at": "2026-12-29T13:02:31.030068+00:00",
+  "brief_date": "2026-12-29",
   "macro_read": null,
   "headlines": [
     {
-      "id": "mm-2026-12-28-1",
-      "title": "US Futures Fall as China Chip Curbs, Cuba Strike Hit Sentiment",
-      "source": "bloomberg.com",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-28/us-stock-futures-drop-as-china-curbs-cuba-strike-hit-sentiment",
-      "published_at": "2026-12-28T12:00:00Z",
-      "summary": "Two geopolitical grenades landed at once: a U.S. precision strike on a Cuban naval shipyard and Trump letting the China AI chip export bill become law without his signature. The tape is reading it as a risk-off double-header — equity futures down, dollar bid, and the whole semiconductor complex under pressure. This hits SPY, QQQ, NVDA, AMD, and every name with China revenue exposure simultaneously.",
+      "id": "mm-2026-12-29-1",
+      "title": "European markets on edge after US attack on Cuba – US futures under pressure, oil prices fluctuate",
+      "source": "en.protothema.gr",
+      "url": "https://en.protothema.gr/2026/12/28/european-markets-on-edge-after-us-attack-on-cuba-us-futures-under-pressure-oil-prices-fluctuate/",
+      "published_at": "2026-12-29T12:00:00Z",
+      "summary": "Listen up — the US just bombed a Cuban naval shipyard and the whole tape is repricing risk. Treasuries are selling off on fiscal and inflation fears, the dollar caught a bid, gold gave back gains, and world stocks took a hit across the board. This is the kind of geopolitical shock that touches everything from defense names to airlines to oil — and with Hormuz tanker attacks running simultaneously, the risk-off cocktail is potent.",
       "tickers": [
         "SPY"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-28-2",
-      "title": "Trump will not sign China AI chip bill but will let it become law - Reuters",
-      "source": "news.google.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag",
-      "published_at": "2026-12-28T12:00:00Z",
-      "summary": "Trump's decision to let the China AI chip export restrictions become law is a direct gut-punch to the semiconductor sector — Nvidia, AMD, and their supply chain partners now face a harder ceiling on China revenue with no presidential lifeline. The Street had been pricing in a possible veto; that bid just evaporated. Watch NVDA, AMAT, and ASML for the first real price discovery.",
+      "id": "mm-2026-12-29-2",
+      "title": "Trump says he will let export control bill become law without his signature",
+      "source": "cnbc.com",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "published_at": "2026-12-29T12:00:00Z",
+      "summary": "The Export Controls Modernization Act of 2026 is becoming law whether Trump likes it or not, and the semiconductor complex is already feeling it — KOSPI dropped 2% with Samsung and SK Hynix leading the slide. This is a direct hit on the chip supply chain: Nvidia, AMD, and their customers in China are all in the crosshairs, and it puts the US-China trade truce under serious strain heading into 2027.",
       "tickers": [
         "NVDA"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-28-3",
-      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-      "published_at": "2026-12-28T12:00:00Z",
-      "summary": "Trump calling the Fed America's 'most dangerous enemy' is the kind of headline that rattles the long bond and puts the dollar in a tough spot — markets hate central bank independence being questioned, full stop. With the Fed already signaling rates stay higher into 2027, this adds political noise to an already complicated rate picture. Bonds, financials, and rate-sensitive sectors all have to reprice the tail risk of a politicized Fed.",
+      "id": "mm-2026-12-29-3",
+      "title": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns",
+      "source": "news.google.com",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+      "published_at": "2026-12-29T12:00:00Z",
+      "summary": "Two tankers hit near Hormuz while oil steadies around $90 — that's a market telling you it's nervous but not panicking yet. Iraq is already routing crude through Syria to dodge the Strait, and with Iran digging in on sanctions demands, any escalation here sends energy prices and shipping costs screaming higher. Energy stocks, tanker names, and refiners are all watching this waterway like a hawk.",
       "tickers": [
-        "TLT"
+        "USO"
       ],
       "sentiment": null
     }
@@ -46,24 +46,24 @@
       "rank": 1,
       "ticker": "SPY",
       "category": "geopolitical",
-      "title": "US Futures Fall as China Chip Curbs, Cuba Strike Hit Sentiment",
-      "justification": "Two geopolitical grenades landed at once: a U.S. precision strike on a Cuban naval shipyard and Trump letting the China AI chip export bill become law without his signature. The tape is reading it as a risk-off double-header — equity futures down, dollar bid, and the whole semiconductor complex under pressure. This hits SPY, QQQ, NVDA, AMD, and every name with China revenue exposure simultaneously.",
+      "title": "European markets on edge after US attack on Cuba – US futures under pressure, oil prices fluctuate",
+      "justification": "Listen up — the US just bombed a Cuban naval shipyard and the whole tape is repricing risk. Treasuries are selling off on fiscal and inflation fears, the dollar caught a bid, gold gave back gains, and world stocks took a hit across the board. This is the kind of geopolitical shock that touches everything from defense names to airlines to oil — and with Hormuz tanker attacks running simultaneously, the risk-off cocktail is potent.",
       "verdict": null
     },
     {
       "rank": 2,
       "ticker": "NVDA",
       "category": "single_name",
-      "title": "Trump will not sign China AI chip bill but will let it become law - Reuters",
-      "justification": "Trump's decision to let the China AI chip export restrictions become law is a direct gut-punch to the semiconductor sector — Nvidia, AMD, and their supply chain partners now face a harder ceiling on China revenue with no presidential lifeline. The Street had been pricing in a possible veto; that bid just evaporated. Watch NVDA, AMAT, and ASML for the first real price discovery.",
+      "title": "Trump says he will let export control bill become law without his signature",
+      "justification": "The Export Controls Modernization Act of 2026 is becoming law whether Trump likes it or not, and the semiconductor complex is already feeling it — KOSPI dropped 2% with Samsung and SK Hynix leading the slide. This is a direct hit on the chip supply chain: Nvidia, AMD, and their customers in China are all in the crosshairs, and it puts the US-China trade truce under serious strain heading into 2027.",
       "verdict": null
     },
     {
       "rank": 3,
-      "ticker": "TLT",
-      "category": "macro",
-      "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "justification": "Trump calling the Fed America's 'most dangerous enemy' is the kind of headline that rattles the long bond and puts the dollar in a tough spot — markets hate central bank independence being questioned, full stop. With the Fed already signaling rates stay higher into 2027, this adds political noise to an already complicated rate picture. Bonds, financials, and rate-sensitive sectors all have to reprice the tail risk of a politicized Fed.",
+      "ticker": "USO",
+      "category": "commodity",
+      "title": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns",
+      "justification": "Two tankers hit near Hormuz while oil steadies around $90 — that's a market telling you it's nervous but not panicking yet. Iraq is already routing crude through Syria to dodge the Strait, and with Iran digging in on sanctions demands, any escalation here sends energy prices and shipping costs screaming higher. Energy stocks, tanker names, and refiners are all watching this waterway like a hawk.",
       "verdict": null
     }
   ]
