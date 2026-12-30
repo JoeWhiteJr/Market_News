@@ -1,40 +1,40 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-29T13:02:31.030068+00:00",
-  "brief_date": "2026-12-29",
+  "generated_at": "2026-12-30T13:02:16.338564+00:00",
+  "brief_date": "2026-12-30",
   "macro_read": null,
   "headlines": [
     {
-      "id": "mm-2026-12-29-1",
-      "title": "European markets on edge after US attack on Cuba – US futures under pressure, oil prices fluctuate",
-      "source": "en.protothema.gr",
-      "url": "https://en.protothema.gr/2026/12/28/european-markets-on-edge-after-us-attack-on-cuba-us-futures-under-pressure-oil-prices-fluctuate/",
-      "published_at": "2026-12-29T12:00:00Z",
-      "summary": "Listen up — the US just bombed a Cuban naval shipyard and the whole tape is repricing risk. Treasuries are selling off on fiscal and inflation fears, the dollar caught a bid, gold gave back gains, and world stocks took a hit across the board. This is the kind of geopolitical shock that touches everything from defense names to airlines to oil — and with Hormuz tanker attacks running simultaneously, the risk-off cocktail is potent.",
+      "id": "mm-2026-12-30-1",
+      "title": "Wall Street faces two 'death crosses.' Can Santa Claus still deliver a rally?",
+      "source": "marketwatch.com",
+      "url": "https://www.marketwatch.com/story/wall-street-faces-two-death-crosses-can-santa-claus-still-deliver-a-rally-9c23e60d?mod=mw_rss_topstories",
+      "published_at": "2026-12-30T12:00:00Z",
+      "summary": "The S&P 500 AND the Dow have both printed DEATH CROSSES simultaneously for the first time since April 2025 — the 50-day moving average slicing below the 200-day on two major indexes at once, right as Fed minutes loom and Treasury yields edge higher on January-hike chatter. The consensus will tell you it's a lagging indicator; the CONSENSUS also told you the Fed was done hiking. Broad market (SPY, DIA, QQQ) is the blast radius here, and thin year-end liquidity means the signal hits harder than it would in February.",
       "tickers": [
         "SPY"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-29-2",
-      "title": "Trump says he will let export control bill become law without his signature",
+      "id": "mm-2026-12-30-2",
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
       "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-      "published_at": "2026-12-29T12:00:00Z",
-      "summary": "The Export Controls Modernization Act of 2026 is becoming law whether Trump likes it or not, and the semiconductor complex is already feeling it — KOSPI dropped 2% with Samsung and SK Hynix leading the slide. This is a direct hit on the chip supply chain: Nvidia, AMD, and their customers in China are all in the crosshairs, and it puts the US-China trade truce under serious strain heading into 2027.",
+      "url": "https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html",
+      "published_at": "2026-12-30T12:00:00Z",
+      "summary": "Oracle is reportedly borrowing up to $16 billion — backed by Broadcom financing — to purchase OpenAI's custom 'Jalapeño' inference chips, then LEASE them back to OpenAI. This is a DIRECT threat to Nvidia's stranglehold on the AI compute stack: if OpenAI scales on custom silicon routed through Oracle's balance sheet, NVDA's inference revenue story gets a hole punched in it. ORCL, AVGO, and NVDA all move on this; the broader AI infrastructure trade (SMH) gets repriced as the market digests what a $16B bet on non-Nvidia chips actually means for the pecking order.",
       "tickers": [
         "NVDA"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-29-3",
-      "title": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns",
+      "id": "mm-2026-12-30-3",
+      "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia",
       "source": "news.google.com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-      "published_at": "2026-12-29T12:00:00Z",
-      "summary": "Two tankers hit near Hormuz while oil steadies around $90 — that's a market telling you it's nervous but not panicking yet. Iraq is already routing crude through Syria to dodge the Strait, and with Iran digging in on sanctions demands, any escalation here sends energy prices and shipping costs screaming higher. Energy stocks, tanker names, and refiners are all watching this waterway like a hawk.",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUdSSkk2elVkYTRmY29uYjdSQ3ZON0FWdWJ0RFhWRmNpZ0RhODRyVmpla1U0TWNNLWt0R1FpNVBEdml5aWwwcmczTzVySm9oT0V4bXNOQi1qOFR2bXJrR21udnBEY3hMNTJ2YlpIbGY4SGV4LWNwcUZOUmkwVTNiUXVxME5JbTRydjhQQ1prWDNaRmNhNFc3RHMybUlwaVV3Skk5dngwM1RCcHIzZU40dnUzSVhQUlhyNkZ0bWw5N2Y5UQ?oc=5",
+      "published_at": "2026-12-30T12:00:00Z",
+      "summary": "Houthi strikes on SAUDI ENERGY FACILITIES — not just shipping lanes — is a qualitatively different escalation than the tanker harassment the market has already priced in and shrugged off. Saudi Aramco infrastructure is the single most consequential chokepoint in global oil supply, and a confirmed hit there would reprice USO, XLE, and airline stocks (jet fuel) in a hurry. The market is currently IGNORING this alongside the Gulf of Oman vessel strike and the LNG tanker rerouting out of the Florida Straits — that's a lot of geopolitical noise being dismissed at once, which is precisely when one of them bites.",
       "tickers": [
         "USO"
       ],
@@ -45,25 +45,25 @@
     {
       "rank": 1,
       "ticker": "SPY",
-      "category": "geopolitical",
-      "title": "European markets on edge after US attack on Cuba – US futures under pressure, oil prices fluctuate",
-      "justification": "Listen up — the US just bombed a Cuban naval shipyard and the whole tape is repricing risk. Treasuries are selling off on fiscal and inflation fears, the dollar caught a bid, gold gave back gains, and world stocks took a hit across the board. This is the kind of geopolitical shock that touches everything from defense names to airlines to oil — and with Hormuz tanker attacks running simultaneously, the risk-off cocktail is potent.",
+      "category": "macro",
+      "title": "Wall Street faces two 'death crosses.' Can Santa Claus still deliver a rally?",
+      "justification": "The S&P 500 AND the Dow have both printed DEATH CROSSES simultaneously for the first time since April 2025 — the 50-day moving average slicing below the 200-day on two major indexes at once, right as Fed minutes loom and Treasury yields edge higher on January-hike chatter. The consensus will tell you it's a lagging indicator; the CONSENSUS also told you the Fed was done hiking. Broad market (SPY, DIA, QQQ) is the blast radius here, and thin year-end liquidity means the signal hits harder than it would in February.",
       "verdict": null
     },
     {
       "rank": 2,
       "ticker": "NVDA",
       "category": "single_name",
-      "title": "Trump says he will let export control bill become law without his signature",
-      "justification": "The Export Controls Modernization Act of 2026 is becoming law whether Trump likes it or not, and the semiconductor complex is already feeling it — KOSPI dropped 2% with Samsung and SK Hynix leading the slide. This is a direct hit on the chip supply chain: Nvidia, AMD, and their customers in China are all in the crosshairs, and it puts the US-China trade truce under serious strain heading into 2027.",
+      "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+      "justification": "Oracle is reportedly borrowing up to $16 billion — backed by Broadcom financing — to purchase OpenAI's custom 'Jalapeño' inference chips, then LEASE them back to OpenAI. This is a DIRECT threat to Nvidia's stranglehold on the AI compute stack: if OpenAI scales on custom silicon routed through Oracle's balance sheet, NVDA's inference revenue story gets a hole punched in it. ORCL, AVGO, and NVDA all move on this; the broader AI infrastructure trade (SMH) gets repriced as the market digests what a $16B bet on non-Nvidia chips actually means for the pecking order.",
       "verdict": null
     },
     {
       "rank": 3,
       "ticker": "USO",
-      "category": "commodity",
-      "title": "Oil prices steady, though Hormuz tanker attacks revive some supply concerns",
-      "justification": "Two tankers hit near Hormuz while oil steadies around $90 — that's a market telling you it's nervous but not panicking yet. Iraq is already routing crude through Syria to dodge the Strait, and with Iran digging in on sanctions demands, any escalation here sends energy prices and shipping costs screaming higher. Energy stocks, tanker names, and refiners are all watching this waterway like a hawk.",
+      "category": "geopolitical",
+      "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia",
+      "justification": "Houthi strikes on SAUDI ENERGY FACILITIES — not just shipping lanes — is a qualitatively different escalation than the tanker harassment the market has already priced in and shrugged off. Saudi Aramco infrastructure is the single most consequential chokepoint in global oil supply, and a confirmed hit there would reprice USO, XLE, and airline stocks (jet fuel) in a hurry. The market is currently IGNORING this alongside the Gulf of Oman vessel strike and the LNG tanker rerouting out of the Florida Straits — that's a lot of geopolitical noise being dismissed at once, which is precisely when one of them bites.",
       "verdict": null
     }
   ]
