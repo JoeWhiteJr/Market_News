@@ -1,42 +1,42 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T13:02:38.952865+00:00",
-  "brief_date": "2026-12-31",
+  "generated_at": "2027-01-01T13:02:03.365972+00:00",
+  "brief_date": "2027-01-01",
   "macro_read": null,
   "headlines": [
     {
-      "id": "mm-2026-12-31-1",
-      "title": "Oil prices up 6% after report that US is weighing new Iran strikes",
+      "id": "mm-2027-01-01-1",
+      "title": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
       "source": "news.google.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
-      "published_at": "2026-12-31T12:00:00Z",
-      "summary": "Six percent on the crude tape in a single session is not noise — that's a fire alarm. Potential fresh U.S. strikes on Iran, combined with Hormuz tanker incidents and Houthi attacks on Saudi Aramco infrastructure, puts every energy name, airline, and rate-sensitive bond in play simultaneously. This is the kind of headline that reprices risk across the whole board before the opening bell.",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ",
+      "published_at": "2027-01-01T12:00:00Z",
+      "summary": "A 7% single-session crude spike on Iran strike fears is the kind of tape-ripping move that hits everything at once — energy names catch a bid while airlines, truckers, and rate-sensitive sectors get smacked. With the 10-year already kissing 5.2% and the Fed leaning hawkish, adding a Middle East war premium to oil is the last thing this market needed heading into the new year.",
       "tickers": [
         "USO"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-31-2",
-      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-      "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-      "published_at": "2026-12-31T12:00:00Z",
-      "summary": "When the Fed minutes drop and the word 'bigger' shows up next to 'moves,' the long bond takes a hit and growth stocks feel the squeeze — that's exactly what played out here. The 10-year punching above 5.1% for the first time since 2001 is the real tell; that's a structural reset for equity valuations, mortgage rates, and corporate borrowing costs across every sector. Don't fight the Fed, kids — they're still swinging.",
+      "id": "mm-2027-01-01-2",
+      "title": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
+      "source": "news.google.com",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE",
+      "published_at": "2027-01-01T12:00:00Z",
+      "summary": "Three hikes priced in by June is a gut-punch to the bull case — the long bond is already at 5.2% and re-pricing faster than most portfolio managers want to admit. This repricing hits growth stocks, real estate, and anything that got bid up on the 'soft landing' story; it's the macro headwind that ties together the four-day losing streak and the year-end selloff.",
       "tickers": [
         "SPY"
       ],
       "sentiment": null
     },
     {
-      "id": "mm-2026-12-31-3",
-      "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "id": "mm-2027-01-01-3",
+      "title": "Trump hikes Canada auto tariffs to 35%",
       "source": "cnbc.com",
-      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-      "published_at": "2026-12-31T12:00:00Z",
-      "summary": "A 15% tariff on refined copper imports — rising to 30% in 2028 — is a direct cost shock to every manufacturer, EV maker, grid builder, and data center contractor in the country. Copper is the circulatory system of the industrial economy, so this hits miners, utilities, defense contractors, and the AI infrastructure buildout all at once. The tape in UK miners already moved on this; U.S. names will get their turn at the open.",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "published_at": "2027-01-01T12:00:00Z",
+      "summary": "A 35% auto tariff on Canada is a direct hit to the Detroit Three — Ford, GM, and Stellantis all have deep cross-border supply chains that just got a lot more expensive overnight. This one moves single names hard and ripples into auto parts suppliers, Canadian exporters, and any consumer discretionary name exposed to vehicle pricing.",
       "tickers": [
-        "CPER"
+        "GM"
       ],
       "sentiment": null
     }
@@ -46,24 +46,24 @@
       "rank": 1,
       "ticker": "USO",
       "category": "geopolitical",
-      "title": "Oil prices up 6% after report that US is weighing new Iran strikes",
-      "justification": "Six percent on the crude tape in a single session is not noise — that's a fire alarm. Potential fresh U.S. strikes on Iran, combined with Hormuz tanker incidents and Houthi attacks on Saudi Aramco infrastructure, puts every energy name, airline, and rate-sensitive bond in play simultaneously. This is the kind of headline that reprices risk across the whole board before the opening bell.",
+      "title": "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
+      "justification": "A 7% single-session crude spike on Iran strike fears is the kind of tape-ripping move that hits everything at once — energy names catch a bid while airlines, truckers, and rate-sensitive sectors get smacked. With the 10-year already kissing 5.2% and the Fed leaning hawkish, adding a Middle East war premium to oil is the last thing this market needed heading into the new year.",
       "verdict": null
     },
     {
       "rank": 2,
       "ticker": "SPY",
       "category": "macro",
-      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-      "justification": "When the Fed minutes drop and the word 'bigger' shows up next to 'moves,' the long bond takes a hit and growth stocks feel the squeeze — that's exactly what played out here. The 10-year punching above 5.1% for the first time since 2001 is the real tell; that's a structural reset for equity valuations, mortgage rates, and corporate borrowing costs across every sector. Don't fight the Fed, kids — they're still swinging.",
+      "title": "Traders expect three Fed rate hikes by June as inflation risks rise - Reuters",
+      "justification": "Three hikes priced in by June is a gut-punch to the bull case — the long bond is already at 5.2% and re-pricing faster than most portfolio managers want to admit. This repricing hits growth stocks, real estate, and anything that got bid up on the 'soft landing' story; it's the macro headwind that ties together the four-day losing streak and the year-end selloff.",
       "verdict": null
     },
     {
       "rank": 3,
-      "ticker": "CPER",
-      "category": "commodity",
-      "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "justification": "A 15% tariff on refined copper imports — rising to 30% in 2028 — is a direct cost shock to every manufacturer, EV maker, grid builder, and data center contractor in the country. Copper is the circulatory system of the industrial economy, so this hits miners, utilities, defense contractors, and the AI infrastructure buildout all at once. The tape in UK miners already moved on this; U.S. names will get their turn at the open.",
+      "ticker": "GM",
+      "category": "single_name",
+      "title": "Trump hikes Canada auto tariffs to 35%",
+      "justification": "A 35% auto tariff on Canada is a direct hit to the Detroit Three — Ford, GM, and Stellantis all have deep cross-border supply chains that just got a lot more expensive overnight. This one moves single names hard and ripples into auto parts suppliers, Canadian exporters, and any consumer discretionary name exposed to vehicle pricing.",
       "verdict": null
     }
   ]
